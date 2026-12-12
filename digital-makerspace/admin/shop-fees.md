@@ -23,7 +23,7 @@ The page has two tabs: **Send Charge** and **Fee Catalog**.
 3. Under **Line Items**, pick an item from the catalog, or type a custom **Item Name**. Add an optional **Description**, the **Unit Price ($)** and the **Qty**. The line total is shown.
 4. To add more items, choose **Add Another Item**. With more than one item, an **Invoice Label** is required. It becomes the invoice's name, for example the shop the charges came from. With a single item, the item's name is used.
 5. Check the **Total** and the member's name, then choose **Generate Invoice**.
-6. Read the **Confirm Invoice** box and choose **Send Invoice**.
+6. Read **Confirm Invoice**. Check any notices about catalog price changes or new items, then choose **Send Invoice**.
 
 The page confirms that the invoice was sent and that the member will receive an email. Choose **Send Another** to make the next one. Each line needs a name, a price above zero and a quantity.
 
@@ -36,7 +36,7 @@ The invoice appears on the member's profile with their other invoices. See [Bill
 The **Fee Catalog** is the list of ready-made items offered on the Send Charge tab. Each item has a name, a description and a unit price, and is shown as **Active** or **Disabled**.
 
 - **Add Item** asks for an **Item Name**, an optional **Description** and a **Unit Price ($)**.
-- Tick an item to use **Edit** or **Delete**. Delete only removes it from the list. Invoices already sent are not changed.
+- Tick an item to use **Edit** or **Delete**. After editing, choose **Save changes** or **Cancel** beside the fields. Deleting an item removes it from the list and leaves existing invoices unchanged.
 - Prices can always be changed when you send a charge.
 
 ## Troubleshooting

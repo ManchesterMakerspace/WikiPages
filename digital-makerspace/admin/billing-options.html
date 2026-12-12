@@ -19,7 +19,7 @@ dateCreated: 2019-09-26T12:04:45.111Z
   <li><strong>Outstanding Invoices / Dues</strong>: everything currently owed. See below.</li>
 </ul>
 <h2>The Billing Options tab</h2>
-<p>The table lists each option with its name, description, billing frequency (in months), amount, whether it is disabled, and whether it carries a promotion. Tick a row to enable <strong>Edit Billing Option</strong> and <strong>Delete Billing Option</strong>. <strong>Create Billing Option</strong> is always available.</p>
+<p>The table lists each option with its name, description, billing frequency (in months), amount and status. The <strong>Promotion</strong> column says <strong>Yes</strong> or <strong>No</strong>. Tick a row to enable <strong>Edit Billing Option</strong> and <strong>Delete Billing Option</strong>. <strong>Create Billing Option</strong> is always available.</p>
 <p>Members see membership options when they <a href="/digital-makerspace/sign-up">sign up</a> or change their subscription in their <a href="/digital-makerspace/manage-membership">account settings</a>. Rental options are chosen per rental type. See <a href="/digital-makerspace/admin/rentals">Rental Management</a>.</p>
 <h2>Create a billing option</h2>
 <h3>Step 1: make the plan in Braintree (only if it does not exist yet)</h3>
@@ -47,7 +47,8 @@ dateCreated: 2019-09-26T12:04:45.111Z
 <h2>Outstanding Invoices / Dues</h2>
 <p>This tab lists everything members currently owe, with the member, the type, the due date, the amount and the status. Use <strong>Filters</strong> to narrow the list.</p>
 <ul>
-  <li><strong>View</strong> shows an invoice's details. <strong>Mark as Paid</strong> settles it without a payment through the portal. You are asked to confirm.</li>
+  <li><strong>View</strong> opens <strong>Invoice Details</strong>. <strong>Mark as Paid</strong> settles the invoice without a payment through the portal. You are asked to confirm.</li>
+  <li>If <strong>Orphaned Only</strong> is available under <strong>Filters</strong>, use it to check orphaned subscription invoices. Confirm that the subscription is already cancelled in Braintree before choosing <strong>Clean Up</strong>. Check the subscription in the dialog. Confirming <strong>Clean Up</strong> removes all unsettled invoices for that subscription and clears the member's subscription fields. Choose <strong>Cancel</strong> to leave them unchanged.</li>
   <li><strong>Delete Invoice</strong> removes the invoice you ticked. The box shows the member, description, amount and due date to confirm.</li>
   <li>To create an invoice, open the member's profile and use <strong>Create New Invoice</strong> on the <strong>Dues</strong> tab. Choose <strong>Membership</strong> or <strong>Rental</strong>, the <strong>Billing Option</strong>, and tick <strong>Apply Discount</strong> if it applies, then click <strong>Save</strong>.</li>
 </ul>
