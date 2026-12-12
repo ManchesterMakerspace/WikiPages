@@ -22,7 +22,7 @@ To change a text value, choose the pencil beside it, type the new value and choo
   - **Treasurer Channel:** billing alerts and discount notices.
   - **RM Channel:** Resource Manager notices, such as checkout requests and reminders. The default is `resource_managers`.
   - **Members Relations Channel:** membership and volunteer approval alerts, and payment announcements. The default is `members_relations`.
-  - **Logs Channel:** system logs and alerts about Slack users who are not linked to a member.
+  - **Logs Channel:** system logs and alerts about Slack users who are not linked to a member. If a checkout announcement fails with `channel_not_found`, look here for `[SlackChannelNotFound]`. The alert shows the channel name or ID the portal tried. For a failed `chat.update`, check the tool's announcement channel or its shop's Slack channel and confirm the bot has access.
   - **New Members Channel:** welcome messages for new Slack members.
   - **Fix Tickets Channel:** where new and updated repair tickets are announced. Saving it blank turns announcements off.
   - **Volunteer Pending Channel:** notified when a volunteer task is waiting for review.

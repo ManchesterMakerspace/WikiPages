@@ -12,6 +12,30 @@ dateCreated: 2020-01-22T13:33:00.704Z
 
 Something did not happen the way you expected? Find your situation below. If you cannot fix it yourself, ask in **#discuss-talk-to-the-board** on Slack, or come to an open house.
 
+## Continuous paid membership count
+
+### My count is missing or lower than expected
+
+Choose **Retry** if the profile could not load the count. It credits paid months
+when membership time is applied; a payment held until your first key fob counts
+when released. Admin Renew and earned membership add no paid months. Refunds
+reduce the original paid contribution, and only whole months are displayed. A
+240-hour lapse past expiration or a revocation resets the count.
+
+**Estimated history** means older records or continuity are incomplete. Ask an
+administrator to review your receipts and payment history. A Resource Manager
+cannot read another member's count through that role. Do not share private
+receipts or account details in a public channel.
+
+### An administrator cannot save an increase
+
+Enter a greater whole number and a **Correction reason**. If **Paid membership
+changed** appears, review the refreshed current value before saving again. A
+revoked, deadline-expired or missing-expiration account must have its appropriate
+eligibility/expiration restored first; that does not automatically recover the
+old paid streak. **Increase paid membership months** is Admin only. See
+[Paid Membership Months](/digital-makerspace/admin/paid-membership-months).
+
 ## Signing in
 
 ### An event is missing from the signup question
@@ -93,11 +117,71 @@ A fob works only while your membership is active and not expired, and only if it
 
 Look at **Subscriptions** in the portal menu. If you pay by subscription, the date moves forward after each successful payment. If something does not look right, tell the board.
 
+### The entrance display did not show my agenda
+
+Some doors update the Recent check-ins list without opening a welcome on this kiosk. A door that sends only your name can show the large first-name greeting immediately. Your agenda opens when the kiosk receives your fob’s card ID and verifies your membership. If the greeting stays on screen, tap your own active fob on the reader beside the display. If there is no recommendation on a busy agenda, tap through to your details. A missing or expired paragraph leaves the usual details unchanged. Check your expiration date on the portal Home page and your door scans in [Check-In Activity](/digital-makerspace/members/check-in-activity). If the local tap or a welcome-enabled door still fails, tell the board which reader you used and when.
+
+### The volunteer board or today’s Eventbrite list is unavailable
+
+Tell the operator which list and kiosk you saw and the time. Operators can check `journalctl -u welcomepi.service` or the configured syslog for the feed and reason. A missing or rejected station token can send the kiosk to MongoDB. For HTTP 401 or 403 check the station in **Member Portal Settings → WelcomePi Stations** and its token in `/etc/welcomepi.env`. For timeouts check HTTPS access to `RAILS_URI`. If the fallback also failed, check the kiosk’s MongoDB read access. The kiosk retries automatically.
+
+### My reservation scan did not confirm
+
+Use the kiosk’s attached reader and present your active fob and the **Reservations** card within 30 seconds. Check that the booking belongs to you, covers a tool or shop served by the station, is approved, and is fully paid if a fee applies. Check-in opens 30 minutes before the start. Another member’s ongoing booking on an overlapping resource can block check-in. Checkout opens at the booked start. If the confirmation was interrupted, check your current reservation before trying again. Tell the operator which station you used and when.
+
+### The entrance display did not show a camera snapshot
+
+Look for a QR on the public board or the last page of a loaded agenda. A photo waits up to 30 seconds for one. On the kiosk LAN, open `/stats.html` and check **Recent Unparsed messages** for the topic, original payload and error. For a pixel-limit error, lower the camera resolution to 1920 × 1080 or smaller and send a fresh snapshot. To see a public photo on your phone, reload `/index.image` during its 30-second window. The viewer refreshes automatically every three minutes.
+
+If the photo never appeared, tell the kiosk operator when you expected it and which page was showing. On the Pi, the operator can run `sudo journalctl -b -u welcomepi.service` and follow the MQTT topic and receipt number. The entries show which URL check failed, whether the camera returned an image, and whether the kiosk displayed it or ran out of time waiting for a QR.
+
+### My Ledger character sheet shows a rank icon instead of my custom avatar
+
+If you have a current custom avatar and avatars are enabled in your Ledger preferences, tell the kiosk operator when you opened your character sheet. The operator can look for **Custom Ledger avatar** in the service journal or configured syslog. Entries marked **Slack returned HTML** include the HTTP status and the page source, with numbered parts for longer pages. A Slack sign-in page or permission error calls for checking the kiosk token’s access to the Ledger DM. A **file size mismatch** shows the number of bytes received and the size Slack reported. If both image sizes fail validation, a Ledger administrator can inspect the pair with `/ledger-admin avatar @member`.
+
+### A workshop lamp stays monochrome
+
+Open `http://welcomepi.local:8080/stats.html` on the kiosk LAN. **Never** under **Last seen** means no sensor topic has matched that shop since startup or since the shop was added. Check **Recent Unparsed messages** for the topic and payload preview, then ask the operator to check the shop aliases, sensor value and broker read grants. A zero reading, `off` or `snow` clears that sensor. The lamp returns to monochrome when every sensor has cleared or faded to zero.
+
+### The entrance monitor shows No Signal
+
+After four quiet hours the kiosk either shows solid black or puts the monitor into standby. Some monitors show **No Signal** in standby. Tap your active fob once on the reader beside it and give the monitor a few seconds to show your welcome. If it stays dark, tell the board which reader you used and when.
+
+### The entrance display showed another welcome while I was reading
+
+To see your checkout columns or details after a door welcome, first tap the reader beside the screen to start your local visit. Lift and tap the same fob when you see **Tap Again**. A door arrival can replace an agenda immediately. Opening your checkout columns, character sheet or kudos gives you 30 seconds before a waiting arrival with a verified fob takes over. A name-only arrival leaves that view on screen. Tap your fob to open your agenda again. You can also scan the portal QR code and use your own phone.
+
+### I can't find the tool or didn't get a Slack card
+
+If you see a QR code in place of a photo, scan it to open the public tool page. **Shop location only** and **Location unavailable** mean the map has incomplete placement information. Ask the shop's Resource Manager for help. For **Tool catalog unavailable**, tell the kiosk operator when you tapped the tag.
+
+For a Slack copy, wait for the collectible and countdown before tapping your member fob. A tap during the map opens your greeting. If **Could not send to Slack** appears, check your Slack link and active fob with an admin. Check your DMs before trying again. A new check-in or the end of the countdown can close the card.
+
+### An entrance information card did not open its list
+
+Hold the information card steady on the reader beside the display. If a different card was scanned or someone just checked in at a door, lift and tap the information card again. The kiosk also returns to the board after 15 minutes. If the list opens but fails to load, it retries automatically. For Tasks, operators can check the volunteer feed and MongoDB fallback messages in the service journal. If it still fails, tell the board which card you used, what the display showed and when.
+
+If a card fails immediately after wake, allow time for the live assignment check, then lift and tap it again. If repeated taps fail, tell the board the kiosk, card type and approximate time. Operators can check the directory head for a rejected station token (401) or stale source progress (503).
+
+If Skills shows no sign-offs, lift and retap the same card to look back further. If Busy Times reports a read failure, leave the card screen open for its next retry. Slashed cells have no coverage. On Workshop Activity, slashed intervals are normal after a restart or while a sensor is silent. Report a persistent gap with the workshop name.
+
+On the impact card, **No activity recorded in the past seven days.** means all weekly totals rounded to zero or below. If the screen says that **Makerspace** or **Ledger** totals are temporarily unavailable, it shows any totals it could read and retries on the next refresh. Include the source named on the display when reporting a persistent problem.
+
 ## Payments
 
 ### My payment failed
 
 You should get an email, and a Slack message if your Slack account is linked. The message includes the reason. Open **Payment Methods** in the portal menu to add a new card or change the one on file, then pay what is due from the **Dues** tab on your profile. A failed subscription payment is also tried again automatically. See [Making Payments](/digital-makerspace/payments).
+
+### “Payment already received. Membership time is held until the first fob is issued.”
+
+Staff have already recorded your cash/check payment. It appears as paid while
+the membership time waits for your first key fob. Come to an open house for
+orientation and a fob, or ask in #discuss-talk-to-the-board. Once it is issued,
+the paid time and paid-membership count are applied. Do not submit another
+payment for that receipt.
+If the fob has been issued and the time still has not appeared, ask an Admin to
+check and retry applying the recorded receipt.
 
 ### I was charged and I think it was a mistake
 
