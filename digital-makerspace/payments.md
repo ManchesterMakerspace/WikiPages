@@ -21,8 +21,8 @@ Subscription payments happen automatically once you have set up your subscriptio
 
 1. In the **Dues** tab, tick the dues you want to pay and choose **Pay Selected Dues**. On your Home page, choose **Pay** beside an invoice.
 2. **Step 1, Select a payment method.** Pick a saved payment method, or choose **Add New Payment Method** to add a card, PayPal or Venmo. Choose **Next**. If you pay for a subscription, the method you use becomes your default for later payments unless you change it.
-3. **Step 2, Review and confirm purchase.** Check the items and the total, then choose **Submit Payment**. Choose **Back** to change something.
-4. You see **Payment Successful!** and a link to **View Receipt**. Keep the receipt for your records.
+3. **Step 2, Review and confirm purchase.** Check the items, total and payment method. Use **Back** to change your choice. Choose **Submit Payment** when you are ready. If **Recurring Payment Authorization** opens, read the terms, tick **I agree** and choose **Confirm**.
+4. On **Thank you for your purchase!**, choose **Print Receipt** when the receipt finishes loading or **Return to profile** to leave checkout.
 
 It can take a moment to finish. Wait for the confirmation before you leave the page.
 
@@ -33,6 +33,8 @@ It can take a moment to finish. Wait for the confirmation before you leave the p
 ## Payment methods
 
 You can add, change and remove payment methods in your account settings. See [Manage Membership](/digital-makerspace/manage-membership#add-or-remove-a-payment-method).
+
+Card entry fields and receipts keep a light background in dark mode. If a payment logo does not load, use the method name and account details to identify your choice. If the list fails to load, choose **Retry**.
 
 ## Review what you have paid
 

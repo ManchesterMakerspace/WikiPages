@@ -69,6 +69,8 @@ Use **Reservation Blackouts** for recurring times that should not be freely book
 
 Fill in a **Title**, the **Shop**, how it **Repeats** (for example every week), the **Weekday**, the **Start** and **End** times or **Entire Day**, and optional **Starts on** and **Ends on** dates. Choose **Add Blackout**.
 
+To remove a blackout, choose **Delete** beside it. Check the name in **Delete blackout** and choose **Delete** to confirm or **Cancel** to keep it.
+
 ![Reservation Blackouts](/images/reservations/manager-blackouts.png){width=700px}
 
 ## Slack and calendar

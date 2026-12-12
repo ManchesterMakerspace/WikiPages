@@ -20,6 +20,8 @@ On the front page choose **Sign Up**, or the **Sign Up** button beside a members
 
 The sign-up form has five steps along the top: **Basic Info**, **Agreements**, **Membership**, **Payment** and **Review**.
 
+You can change [Appearance](/digital-makerspace/members/home-and-navigation#appearance) from the top bar at any step. If **Please review** opens, read the messages and use **Close signup messages** or Escape to return to the form. The messages also stay beside the fields that need attention.
+
 ## Step 1: Basic Info
 
 Fill in the **Create an Account** form: your name, mailing address, an optional phone number, your email address (twice) and a password. We ask for your mailing address because it is verified when you receive your key fob. We do not sell your personal information.
@@ -40,7 +42,7 @@ Read the **Code of Conduct** and the **Member Contract**. Tick the box for each 
 
 ## Step 3: Membership
 
-Choose the membership you want. The portal shows the options and their prices. Choose **Sign Up** beside the one you want. If you have a discount code, enter it under **Qualify for a discount?**. Choose **Next**.
+The options appear as cards on smaller screens and a table on larger screens. Choose **Sign Up** beside the membership you want. Check that it says **Selected**. If you have a discount code, enter it under **Qualify for a discount?**. Check **Total Due** and choose **Checkout** or **Next**.
 
 - The **Household** option covers two adults in the same household.
 - Some memberships are a subscription that renews automatically. Others are a single payment for a period.
@@ -48,13 +50,13 @@ Choose the membership you want. The portal shows the options and their prices. C
 
 ## Step 4: Payment
 
-Pick a saved payment method, or add a debit or credit card, PayPal or Venmo. The payment method you use for a subscription becomes your default for later payments until you change it. The screen explains how recurring payments work. Read it, then choose **Next**.
+Choose **Saved Payment Methods**, **Debit or Credit Card**, **PayPal** or **Venmo**. Select the circle beside a method to open its fields. **Refresh payment methods** reloads saved methods. Card entry fields stay light in dark mode. The method you use for a subscription becomes your default for later payments until you change it. Read how recurring payments work and choose **Next**.
 
 If you chose **Other** in step 3, there is no payment or review step. Choosing **Continue** ends the sign-up and takes you to the portal Home page.
 
 ## Step 5: Review
 
-Check everything. You can go back to change your membership or payment method. Then choose **Agree** if asked, and **Submit Payment** to pay. You see **Payment Successful!** and a link to **View Receipt**.
+Check **Member Info**, **Selected Membership** and **Payment Method**. Use **Edit** beside the membership or payment method to change it. Read the authorization, tick **I agree** and choose **Submit Payment**. You see **Payment Successful!** and a link to **View Receipt**.
 
 ## After you sign up
 

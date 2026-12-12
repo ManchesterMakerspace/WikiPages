@@ -10,7 +10,19 @@ dateCreated: 2026-10-21T12:00:00.000Z
 
 # The Member Portal Home Page and Menu
 
-When you sign in to the member portal at members.manchestermakerspace.org, you land on the **Home** page. It shows where your membership stands and what you can do next. Everything else is in the menu at the top right.
+When you sign in to the member portal at members.manchestermakerspace.org, you land on the **Home** page. It shows where your membership stands and what you can do next.
+
+## Appearance
+
+Use the half-filled circle marked **Appearance** in the top bar. You can use it before signing in, during sign-up and while entering a two-factor code.
+
+- **System** follows your device or browser, including changes while the portal is open. This is the default.
+- **Light** keeps a light background.
+- **Dark** keeps a dark background.
+
+A check mark shows your choice. It takes effect immediately and stays in this browser or app after you sign out. Set it separately on each device. On a shared computer, choose **System** to return to the device setting. If your browser blocks storage, your choice can reset when you reload.
+
+Some items keep a light background in dark mode, including QR codes, the signature box, card entry fields and printable documents.
 
 ## The Home page
 
@@ -50,7 +62,7 @@ After you register, the Home page opens with a **Welcome!** message. It reminds 
 
 ## The menu
 
-Open the menu with the three lines at the top right, next to your name.
+Open **Menu** with the three lines at the top right. On a narrow screen your name may appear below the buttons.
 
 ![The member menu](/images/home/menu-member.png){width=700px}
 

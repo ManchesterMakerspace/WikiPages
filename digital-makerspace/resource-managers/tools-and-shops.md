@@ -103,6 +103,14 @@ Tick the shop and click **Edit**. The box lists:
 
 Adding a new shop, deleting one, and assigning its Resource Managers are done by admins and board members.
 
+### Shop map
+
+To edit locations, open **Workshops**, choose a shop you manage and select **Details**. The **Shop Map** under **Tool Checkouts** is a read-only overview.
+
+Select a marker or area on the map or use its name in the list below. **Edit details** opens the location and **Zoom to it** centers the map. Shop colors match Google Calendar in both light and dark mode.
+
+Choose **Delete** on a selected location or **Delete this location** in its editor to open **Delete location**. Check the list before confirming. **Delete** also removes nested locations. Tools lose their location assignments but remain in the catalog. Choose **Cancel** to leave the map unchanged.
+
 ## Print the "Checkout Required" sign
 
 Every tool that requires a checkout should carry the sign with the QR code that starts a request.

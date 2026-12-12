@@ -12,6 +12,12 @@ dateCreated: 2020-01-22T13:33:00.704Z
 
 Something did not happen the way you expected? Find your situation below. If you cannot fix it yourself, ask in **#discuss-talk-to-the-board** on Slack, or come to an open house.
 
+## Appearance
+
+### The portal looks too light or too dark
+
+Open the half-filled circle marked [Appearance](/digital-makerspace/members/home-and-navigation#appearance) in the top bar. Choose **Light** or **Dark** for a fixed appearance, or **System** to follow your device. If the preference disappears, check whether your browser clears site data. Your choice is local to the browser or app. QR codes, signature areas, payment fields and receipts can stay light.
+
 ## Continuous paid membership count
 
 ### My count is missing or lower than expected
@@ -168,6 +174,10 @@ If Skills shows no sign-offs, lift and retap the same card to look back further.
 On the impact card, **No activity recorded in the past seven days.** means all weekly totals rounded to zero or below. If the screen says that **Makerspace** or **Ledger** totals are temporarily unavailable, it shows any totals it could read and retries on the next refresh. Include the source named on the display when reporting a persistent problem.
 
 ## Payments
+
+### My saved payment methods did not load
+
+Use **Retry** in Payment Methods or **Refresh payment methods** during sign-up. Check the method name and account details before continuing. You can select a method even if its logo is missing.
 
 ### My payment failed
 
