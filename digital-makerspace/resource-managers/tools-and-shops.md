@@ -22,6 +22,25 @@ The table shows each tool's name and shop, its **Location**, any **Prerequisites
 - Tick a tool and four buttons appear: **Checkout Required Sheet**, **QR Code**, **Edit** and **Delete**.
 - **Add Tool** is always at the top.
 
+## Manage tool photos
+
+Select a tool and choose **Photos**. You can also use **Workshops** >
+**Tools** > **Find tool**. Select **Choose photo**, check the preview,
+then **Upload photo**. Use a still JPEG or PNG up to 10 MiB and 25
+megapixels. Any picture can appear publicly, so keep people and private
+information out of the frame. The portal keeps a private copy in Slack.
+
+Admins, board members and the tool's shop managers can select an image
+and choose **Remove photo**, then **Remove**. This unlinks the photo.
+Slack retains its file, and cached public copies may last seven more
+days. Checkout approvers can contribute photos but cannot remove them
+using approver access alone.
+
+A missing Slack file is removed automatically and reported in the
+interface log channel. If the image is still needed, upload a new copy.
+A direct upload leaves the current [Ledger quest](/digital-makerspace/slack/tool-photo-quests)
+open until the next weekly cutoff.
+
 ## Add a tool
 
 1. On the **Tools** tab, click **Add Tool**.

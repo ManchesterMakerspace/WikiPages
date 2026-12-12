@@ -12,6 +12,14 @@ dateCreated: 2026-10-16T01:33:11.499Z
 
 This is how an approver records that a member has completed a tool's checkout. It replaces the old "ask in the shop channel" request and the Google Drive checkout list.
 
+## Add a photo of a tool you approve
+
+Open **Workshops** > **Tools** > **Find tool**. Select **Choose photo**
+and review the preview, then **Upload photo**. Use a clear still JPEG or
+PNG up to 10 MiB and 25 megapixels. Keep people and private details out.
+The public tool page can show your photo. Ask the shop's Resource Manager
+to remove an incorrect picture.
+
 ## Who can do this
 
 - Admins and board members, for any tool.

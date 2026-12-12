@@ -20,6 +20,22 @@ Find your situation. Start with the section for your role.
 
 ## Members
 
+### A tool photo is missing or won't upload
+
+**No photos yet** means the gallery is empty. For **Photo unavailable**,
+choose **Retry**. If a Slack file was deleted, its gallery entry is removed.
+A public page can keep showing a cached copy for up to seven days.
+
+If **Choose photo** is missing, check your approval or management assignment
+for this tool with the shop's Resource Manager. To upload, export a still
+JPEG or PNG under 10 MiB and at most 25 megapixels. For a temporary service
+error, retry with the current preview. If problems persist, tell an admin
+which tool and workshop you selected.
+
+For a [Ledger photo quest](/digital-makerspace/slack/tool-photo-quests),
+reopen the quest to check its current deadline. Submit again before cutoff
+if validation failed. Keep your file in Slack until review finishes.
+
 ### "Your membership must first be activated and you must complete your Orientation checkout before requesting this Safety Checkout"
 
 Your membership is not active, or it has expired. Open your profile and check the membership status and expiry date. If it has expired, renew it. If you have just joined, you may still be pending: complete your orientation and key fob steps. A few tools allow pending members to request a checkout; most do not. If your status looks wrong, ask the board.

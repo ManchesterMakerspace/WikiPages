@@ -14,6 +14,17 @@ Some tools are marked **Checkout Required**. A checkout is a hands-on safety ses
 
 You must be checked out on a tool before you use it. Most checkouts are quick, but some tools need a longer class, which may have a cost. The shop's page on this wiki or its Slack channel will tell you what to expect for a particular tool.
 
+## Find a tool and its photos
+
+Sign in to the portal. Open **Workshops**, choose a workshop and select
+**Tools**. Choose **Find tool** beside the tool's name. The Details tab
+shows its gallery even if the tool has no map location. Select an image
+to enlarge it. For more photos, use **Next**, **Previous** or the thumbnails.
+
+The public tool page displays one gallery photo picked each day. A tool
+without photos can still be found or checked out. You can contribute
+through a [Ledger photo quest](/digital-makerspace/slack/tool-photo-quests).
+
 ## Before you start
 
 You can request a checkout when all of these are true:
