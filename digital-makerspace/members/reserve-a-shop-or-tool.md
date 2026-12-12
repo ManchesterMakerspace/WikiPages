@@ -101,3 +101,7 @@ Some shops show "Today's reservations" and "Tomorrow's reservations" in their Sl
 More help: [Troubleshooting](/digital-makerspace/troubleshooting).
 
 *Last reviewed: October 2026*
+
+## At the tool or shop
+
+At an equipped WelcomePi, scan your fob and the **Reservations** card to check in. After the start, scan both again to end your reservation early and release the remaining time. The confirmation lists the resources and end time. [Check-in instructions](/digital-makerspace/members/check-in-activity#checking-in-to-a-reservation)
