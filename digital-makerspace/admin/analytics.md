@@ -26,7 +26,7 @@ Across the top are six counts: **Active Members**, **New This Month**, **Lost Th
 
 Admins and board members can open **Active Fobs** to see fobs with activeMember or nonMember validity that have yet to expire. Each fob counts once.
 
-**Active fobs by reason** shows what set the current expiration. A household member shares the primary member’s reason when the dates come from the same household term. A separate extension has its own reason. Bars identify estimates from older records. **Manual change, reason unknown** means a staff edit set the date without a recorded reason. **Unrecorded** means the available records could not establish a reason.
+**Active fobs by reason** shows what set the current expiration. Select a bar or its label to open Members filtered to that reason, including estimated matches. Use Back to return to the chart. A household member shares the primary member’s reason when the dates come from the same household term. A separate extension has its own reason. Bars identify estimates from older records. **Manual change, reason unknown** means a staff edit set the date without a recorded reason. **Unrecorded** means the available records could not establish a reason.
 
 For paid memberships, **Subscription** covers recurring subscription payments. **Braintree non-recurring pre-paid** covers one-time online payments, including members who pay for one month at a time. **Cash/check** covers payments staff record as received offline. These payments set the reason automatically. Choose **Manual renewal** only when adding time outside the invoice process.
 

@@ -16,7 +16,7 @@ The settings page has five sections down the left side:
 
 | Section | What it is for |
 | --- | --- |
-| **Personal Information** | Your name, email, phone and address. Also a choice to receive emails (this excludes membership notifications). |
+| **Personal Information** | Review your saved name, email, phone and address once your profile loads. You can also choose whether to receive emails, excluding membership notifications. |
 | **Subscriptions** | Your membership: its status, type and next payment, with buttons to change the payment method or cancel. |
 | **Payment Methods** | Add or remove cards, PayPal and Venmo. |
 | **Transactions** | Your payment history. |
