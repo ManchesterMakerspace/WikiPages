@@ -12,6 +12,10 @@ dateCreated: 2020-01-22T13:33:00.704Z
 
 Something did not happen the way you expected? Find your situation below. If you cannot fix it yourself, ask in **#discuss-talk-to-the-board** on Slack, or come to an open house.
 
+## Missing renewal reason
+
+When changing a membership expiration, select a **Renewal reason**. If the field is missing, reload the portal and reopen **Renew** or **Edit**. For **Other**, enter a description containing more than spaces before submitting again.
+
 ## Continuous paid membership count
 
 ### My count is missing or lower than expected

@@ -12,6 +12,10 @@ dateCreated: 2026-10-29T18:00:00.000Z
 
 The **Members** list and each member's profile show small indicators. Hover over any of them to see the details. Only admins and the board see the Slack and Drive indicators.
 
+## Fobs expiring on a date
+
+Selecting a date in **Analytics → Active Fobs** opens Members with a **Fobs expiring** filter. The filter uses each active fob’s expiration in Manchester local time. The usual columns still describe the member. One member can hold multiple matching fobs, so the list can have fewer rows than the chart count. Remove the filter with its × button or go back to return to the chart.
+
 ## Membership status
 
 The status shows **Active**, **Expired**, **N/A** (no term yet), **Not started**, **Revoked**, **Inactive**, **Non-Member** or **Suspended**.
