@@ -21,6 +21,10 @@ Choose **Filters** to narrow the log by **Category**, **Event**, **Changed By**,
 
 Choose **Show detail** on a row to see what changed.
 
+## Membership expiration changes
+
+Manual renewals and date edits record the staff member, previous and new expiration, and selected renewal reason. For **Other**, open the event’s after snapshot to see the explanation. Analytics groups these changes under **Other** and Slack messages omit the explanation.
+
 ## Emails and Slack messages
 
 - **Email Sent**: each email the portal sends to a member is recorded, with the member under **Member Affected**.

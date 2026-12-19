@@ -17,6 +17,9 @@ Something did not happen the way you expected? Find your situation below. If you
 ### The portal looks too light or too dark
 
 Open the half-filled circle marked [Appearance](/digital-makerspace/members/home-and-navigation#appearance) in the top bar. Choose **Light** or **Dark** for a fixed appearance, or **System** to follow your device. If the preference disappears, check whether your browser clears site data. Your choice is local to the browser or app. QR codes, signature areas, payment fields and receipts can stay light.
+## Missing renewal reason
+
+When changing a membership expiration, select a **Renewal reason**. If the field is missing, reload the portal and reopen **Renew** or **Edit**. For **Other**, enter a description containing more than spaces before submitting again.
 
 ## Continuous paid membership count
 
