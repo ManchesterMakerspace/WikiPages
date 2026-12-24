@@ -22,6 +22,8 @@ For “This gift certificate has already been redeemed.” ask staff to check **
 
 For an invalid reference, use only 1–64 letters or digits without the GIFT- prefix. **Gift Certificate** is available only in **Renew Membership** for individuals. If your gift is held after you receive a fob, ask an administrator to review the original transaction. Do not submit another renewal.
 
+If **Delete Account** says the member has a held gift certificate, check **Payment History** to confirm which account holds the gift. Keep that account for the first fob assignment. If the gift was recorded on the wrong account, ask an administrator to review it before deleting either account.
+
 ## Continuous paid membership count
 
 ### My count is missing or lower than expected
