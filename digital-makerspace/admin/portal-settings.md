@@ -16,6 +16,12 @@ The page has six tabs: **Slack**, **Volunteer**, **Reservations**, **Jobs**, **S
 
 To change a text value, choose the pencil beside it, type the new value and choose the save (disk) icon. The cancel (x) icon discards the edit. Switches save as soon as you flip them. Never paste a token or other secret value into a page, message or ticket.
 
+## Portal appearance
+
+Everyone can select [Appearance](/digital-makerspace/members/home-and-navigation#appearance) in the top bar for this browser or app. This choice is separate from the admin settings.
+
+Deployment operators can give the portal a background tint by setting `BGCOLOR` in the Rails environment. Use a CSS color name or a hexadecimal color such as `BGCOLOR="#336699"`. The tint uses the hue in both modes. The portal sets the brightness for legibility. Leave it unset for neutral backgrounds.
+
 ## Slack
 
 - **Slack Channels:** the channel names, without the `#`, that the portal posts to.

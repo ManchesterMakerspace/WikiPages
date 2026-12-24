@@ -71,6 +71,8 @@ Some shops and tools charge by the hour or by the day. When a fee applies, the f
 
 Open the **My Reservations** tab. Your bookings are grouped as **Upcoming**, **Pending Approval** and **Cancelled**. Choose **Edit** to change a booking, or **Cancel** to cancel it. A change can send an approved booking back to pending. Past bookings are on the **History** tab.
 
+From **Workshops**, select the shop and open **Reservations**. Choose **Cancel** beside your booking, check its title in the dialog and choose **Cancel reservation** to release the time. To keep the booking, press Escape or choose **Cancel** in the dialog.
+
 ![My Reservations](/images/reservations/member-my-reservations.png){width=700px}
 
 Please cancel a booking you will not use so someone else can have the time. If your membership expires or is revoked, new and edited bookings are not allowed, but you can still see and cancel the ones you have.

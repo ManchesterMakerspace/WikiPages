@@ -12,9 +12,11 @@ dateCreated: 2019-09-26T11:59:23.149Z
 
 Go to **members.manchestermakerspace.org**. If you do not have an account yet, see [Sign Up](/digital-makerspace/sign-up).
 
+Use [Appearance](/digital-makerspace/members/home-and-navigation#appearance) in the top bar to choose **System**, **Light** or **Dark**. You can change this on the sign-in screen and while setting up or entering an authentication code.
+
 ## Sign in
 
-1. On the front page, choose **Sign In**, or **Already a member? Login** at the top right.
+1. On the front page, choose **Sign In**, or **Already a member? Login** in the top bar.
 2. Enter the email address on your membership and your password, then choose **Sign In**.
 3. You land on your [Home page](/digital-makerspace/members/home-and-navigation).
 
@@ -51,9 +53,11 @@ You can turn on two-factor authentication. After your password, the portal then 
 
 1. Sign in, open the portal menu and choose **Security**.
 2. Under **Two-Factor Authentication (TOTP)**, choose **Enable Two-Factor Authentication**.
-3. Scan the QR code with your authenticator app, enter the 6-digit code it shows, and confirm.
+3. Scan the QR code with your authenticator app, enter the 6-digit code it shows, and select **Confirm**. The QR code stays on a white background in either mode. If you cannot scan it, enter the key below the code into your authenticator app.
 
-From then on, sign in with your password and enter the **Authentication Code** when asked, then choose **Verify**. Two-factor authentication is not required for members at this time, but it is a good idea.
+From then on, sign in with your password and enter the **Authentication Code** when asked, then choose **Verify**. If your role requires two-factor authentication, finish setup before using the rest of the portal.
+
+Where available, **Disable Two-Factor Authentication** opens a confirmation. Choose **Disable** to turn it off or **Cancel** to keep it on.
 
 ## If something goes wrong
 

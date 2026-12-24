@@ -84,7 +84,9 @@ The method you pick is used for the next payment.
 Open **Payment Methods** in your settings.
 
 - To add one, choose **Add New Payment Method**, then pick **Debit or Credit Card**, **PayPal** or **Venmo**. For a card, fill in the card number, expiration date, security code, cardholder name and postal code, and choose **Save Card**. For PayPal or Venmo, follow the prompts.
-- To remove one, choose **Delete Payment Method** and confirm.
+- To remove one, select the saved method and choose **Delete Payment Method**. If a warning lists subscriptions, switch their payment method first to keep them active. **Delete Anyway** cancels the listed subscriptions immediately.
+
+Use **Retry** if the saved methods could not load. The card fields stay light even when you choose [Dark](/digital-makerspace/members/home-and-navigation#appearance).
 
 ![Payment Methods](/images/membership/payment-methods.png){width=700px}
 

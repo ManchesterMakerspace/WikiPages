@@ -58,4 +58,12 @@ When the Slack indicator is red because a manual step is needed, hover over it. 
 
 A green shield means two-factor authentication is on. Grey means it is not. A badge beside the name shows **Admin**, **Board** or **RM** (resource manager). Members have no badge.
 
+If you have **Reset 2FA** on the member's profile, select it to review the warning. **Reset** signs the member out of all active sessions immediately. **Cancel** leaves their sign-in method unchanged.
+
+## Duplicate or abandoned accounts
+
+For a duplicate or abandoned signup, open the profile and select **Delete Account** if available. Check the name and consequences before choosing **Delete**. This hides the account, releases the email address for reuse and retains its history. If the portal asks you to remove access manually, finish the listed steps before confirming. Use the **Status** field for revocation instead.
+
+**Restore Account** asks you to confirm with **Restore**. The account stays inactive until reactivated. Choose **Cancel** to leave it as it is.
+
 *Last reviewed: October 2026*
