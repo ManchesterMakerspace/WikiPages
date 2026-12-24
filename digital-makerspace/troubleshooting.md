@@ -166,7 +166,7 @@ After four quiet hours the kiosk either shows solid black or puts the monitor in
 
 ### The entrance display showed another welcome while I was reading
 
-To see your checkout columns or details after a door welcome, first tap the reader beside the screen to start your local visit. Lift and tap the same fob when you see **Tap Again**. A door arrival can replace an agenda immediately. Opening your checkout columns, character sheet or kudos gives you 30 seconds before a waiting arrival with a verified fob takes over. A name-only arrival leaves that view on screen. Tap your fob to open your agenda again. You can also scan the portal QR code and use your own phone.
+To see your checkout columns or details after a door welcome, first tap the reader beside the screen to start your local visit. Lift and tap the same fob when you see **Tap Again** or **Tap for More**. The red **Tap for More** prompt means you can turn the page. A door arrival can replace an agenda immediately. Opening your checkout columns, character sheet or kudos gives you 30 seconds before a waiting arrival with a verified fob takes over. A name-only arrival leaves that view on screen. Tap your fob to open your agenda again. You can also scan the portal QR code and use your own phone.
 
 ### I can't find the tool or didn't get a Slack card
 
@@ -178,9 +178,19 @@ For a Slack copy, wait for the collectible and countdown before tapping your mem
 
 Hold the information card steady on the reader beside the display. If a different card was scanned or someone just checked in at a door, lift and tap the information card again. The kiosk also returns to the board after 15 minutes. If the list opens but fails to load, it retries automatically. For Tasks, operators can check the volunteer feed and MongoDB fallback messages in the service journal. If it still fails, tell the board which card you used, what the display showed and when.
 
-If a card fails immediately after wake, allow time for the live assignment check, then lift and tap it again. If repeated taps fail, tell the board the kiosk, card type and approximate time. Operators can check the directory head for a rejected station token (401) or stale source progress (503).
+The kiosk checks for cards about every 160 ms. Hold the fob still until the display responds. Lift it clear for half a second before tapping again.
 
-If Skills shows no sign-offs, lift and retap the same card to look back further. If Busy Times reports a read failure, leave the card screen open for its next retry. Slashed cells have no coverage. On Workshop Activity, slashed intervals are normal after a restart or while a sensor is silent. Report a persistent gap with the workshop name.
+If the **Wildcard** card seems to repeat a screen, it can choose the same one twice. If nothing opens, ask the operator to check the [information card diagnostics](/digital-makerspace/admin/welcomepi-updates#prepare-an-information-card) for a Text record containing exactly `wild`. If your phone identifies the card as MIFARE Classic, mention that to the operator so they can check the kiosk software and card format. You can leave out the card ID.
+
+If today’s date turns blue, the kiosk detected your tap. Red means the kiosk rejected the card or couldn’t verify it. For a member fob, check your membership status. For an information card, hold it in place until the kiosk can read its command. If the wrong screen opens, ask an operator to check for a matching URI. It takes priority over a Text command. If several working cards turn the date red, ask an operator to check the directory connection. The date returns to its usual color on the next full redraw.
+
+If a card fails immediately after wake, allow time for the live assignment check, then lift and tap it again. If repeated taps fail, tell the board the kiosk, card type and approximate time. Operators can run `sudo bash setup.sh check` from the WelcomePi setup folder. Under **Verified directory head and journal access**, check the station token for HTTP 401, the kiosk update and portal access rules for HTTP 403, or directory tracker health for HTTP 503. Each directory 4xx pauses card lookups for ten minutes. When the timer expires, lift and tap the fob again. A successful retry restores lookups automatically.
+
+If **Skills** opens at seven or 30 days, fewer than four different tools had new sign-offs in the shorter period. If you see **No new tool sign-offs in this period**, follow the **Tap again** hint to look back further, up to 90 days. If you see **Sign-off data temporarily unavailable**, leave the screen open for the next retry.
+
+If a tool stays on **Skills** after a revocation, it may have other sign-offs in the displayed period. Renewals and reinstatements do not count. If new sign-offs or revocations only appear after a long delay, tell the board which tool, period and time you observed.
+
+If Busy Times reports a read failure, leave the card screen open for its next retry. Slashed cells have no coverage. On Workshop Activity, slashed intervals are normal after a restart or while a sensor is silent. Report a persistent gap with the workshop name.
 
 On the impact card, **No activity recorded in the past seven days.** means all weekly totals rounded to zero or below. If the screen says that **Makerspace** or **Ledger** totals are temporarily unavailable, it shows any totals it could read and retries on the next refresh. Include the source named on the display when reporting a persistent problem.
 
