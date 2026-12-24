@@ -21,13 +21,21 @@ Open the half-filled circle marked [Appearance](/digital-makerspace/members/home
 
 When changing a membership expiration, select a **Renewal reason**. If the field is missing, reload the portal and reopen **Renew** or **Edit**. For **Other**, enter a description containing more than spaces before submitting again.
 
+## Gift certificates
+
+For “This gift certificate has already been redeemed.” ask staff to check **Payment History**, **Transactions** and **Audit Log**. A held gift is already reserved. A five-character reference also matches the end of a longer number, even when the shorter reference was entered first. Different full numbers can share those last five characters. Verify the original number before retrying.
+
+For an invalid reference, use only 1–64 letters or digits without the GIFT- prefix. **Gift Certificate** is available only in **Renew Membership** for individuals. If your gift is held after you receive a fob, ask an administrator to review the original transaction. Do not submit another renewal.
+
+If **Delete Account** says the member has a held gift certificate, check **Payment History** to confirm which account holds the gift. Keep that account for the first fob assignment. If the gift was recorded on the wrong account, ask an administrator to review it before deleting either account.
+
 ## Continuous paid membership count
 
 ### My count is missing or lower than expected
 
 Choose **Retry** if the profile could not load the count. It credits paid months
 when membership time is applied; a payment held until your first key fob counts
-when released. Admin Renew and earned membership add no paid months. Refunds
+when released. Gift certificates count when applied. Other manual renewals and earned membership add no paid months. Refunds
 reduce the original paid contribution, and only whole months are displayed. A
 240-hour lapse past expiration or a revocation resets the count.
 

@@ -17,8 +17,9 @@ months**; Board and Resource Manager roles cannot correct it.
 Before correcting a count, review the member's receipts, payment application and
 refund history. **Estimated history** means older source records or continuity
 are incomplete. Prepaid terms count immediately when membership duration is
-applied. A first-fob-held payment counts when released. Admin Renew and earned
-extensions add no paid months. A 240-hour lapse or revocation resets the count.
+applied. A first-fob-held payment counts when released. **Gift Certificate** renewals count the full term
+once applied, even though the transaction shows $0.00. Other manual renewals
+and earned extensions add no paid months. A 240-hour lapse or revocation resets the count.
 The profile refreshes the count after its status or expiration changes.
 
 If a confirmed cash/check receipt is recorded but its membership time was not
