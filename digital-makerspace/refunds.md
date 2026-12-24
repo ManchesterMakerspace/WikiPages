@@ -16,6 +16,8 @@ Payments are generally not refunded. To avoid being charged for a membership per
 
 If you believe you are owed a refund, email **contact@manchestermakerspace.org** and explain what happened. If your question is about something else, ask in **#discuss-talk-to-the-board** on Slack.
 
+Gift certificate redemptions show $0.00. You cannot request a refund on that row. For a mistake, contact staff with the transaction ID shown in **View Transaction**.
+
 ## Review your payment history
 
 1. Sign in to the member portal and open **My Profile** from the menu.

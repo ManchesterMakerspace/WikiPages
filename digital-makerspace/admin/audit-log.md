@@ -25,6 +25,8 @@ Choose **Show detail** on a row to see what changed.
 
 Manual renewals and date edits record the staff member, previous and new expiration, and selected renewal reason. For **Other**, open the event’s after snapshot to see the explanation. Analytics groups these changes under **Other** and Slack messages omit the explanation.
 
+Gift Certificate entries record the staff member, term and GIFT- transaction ID in the event details. If the member has no fob, the first entry reserves the certificate. The later expiration change shows when the term was applied. Both entries refer to one transaction.
+
 ## Emails and Slack messages
 
 - **Email Sent**: each email the portal sends to a member is recorded, with the member under **Member Affected**.

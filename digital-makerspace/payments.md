@@ -38,6 +38,10 @@ You can add, change and remove payment methods in your account settings. See [Ma
 
 Open **My Profile** and the **Payment History** tab. It lists the date, amount, description and status of each payment, with a **View Transaction** button for details, **Filters**, and **Download Table**. See [Payment History and Refunds](/digital-makerspace/refunds).
 
+### Gift certificates
+
+Ask an administrator or Board member to apply a certificate to your individual membership. Check **Payment History** for the **Gift Certificate** row. The $0.00 amount means no money was collected during renewal. **Held until first fob** means your paid months start when staff issue your first fob. For **Held for review**, contact staff. Your regular subscription schedule stays the same.
+
 ## If a payment fails
 
 You get an email, and a Slack message if your Slack account is linked, with the reason. Update your payment method and pay again. See [Troubleshooting](/digital-makerspace/troubleshooting).
