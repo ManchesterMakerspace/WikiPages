@@ -72,6 +72,8 @@ Your membership starts when you receive your key fob, not when you pay, so you d
 
 ### Reminder emails
 
+Redeeming a gift counts as payment even while your term is held. Your reminder will be about picking up your first fob. You do not need to pay again.
+
 If you sign up and do not pay or pick up a key fob, the portal emails you a reminder about a week after you sign up and another two weeks after that, and sends a Slack message if you are on Slack. If you have paid but not yet picked up your fob, you get the same kind of reminder starting about a week after your first payment. The reminders stop as soon as you have a fob, and nothing is sent more than 30 days after you sign up or pay. Bring a photo ID to the open house.
 
 ![The Welcome message](/images/signup/welcome.png){width=700px}
