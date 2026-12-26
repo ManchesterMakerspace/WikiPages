@@ -15,7 +15,8 @@ dateCreated: 2026-12-26T05:15:00.000Z
 1. Sign in and choose **Gift Certificates** on your own profile. Current and inactive members with billing access can buy gifts. Revoked and suspended accounts cannot.
 2. Under **Buy a gift**, choose **1 month** or **3 months** and a saved payment method. If you need one, add it in **Payment Methods**. You pay the regular subscription price for that term once. Discounts and promotions do not apply.
 3. Select **Buy certificate** and confirm the amount. Check **My purchases** before trying again if the page closes or the payment is pending. A pending payment cannot be used yet.
-4. When the payment settles, the portal sends you an email. Sign in and use **Download PDF** in **My purchases**. Print the color certificate on letter paper or give the PDF privately to the recipient. Reprinting gives you another copy of the same certificate.
+4. When the payment settles, the portal sends you an email. Sign in and use **Download PDF** in **My purchases**. In the Android app, choose a private location and tap **Save**. If you cancel, you can choose **Download PDF** again.
+5. Print the color certificate on letter paper or give the PDF privately to the recipient. Reprinting gives you another copy of the same certificate.
 
 Anyone with the code or QR image can use the gift. Keep both private. Use the certificate number when contacting staff. Never send the PDF or code in a support message.
 
