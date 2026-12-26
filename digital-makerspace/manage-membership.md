@@ -12,6 +12,8 @@ dateCreated: 2019-09-26T12:00:00.000Z
 
 You manage your membership in your account settings. Sign in to the member portal at **members.manchestermakerspace.org**, then open **Account Settings** from your Home page or your profile. You can also choose **Subscriptions** or **Payment Methods** straight from the portal menu.
 
+On your own profile, [Gift Certificates](/digital-makerspace/gift-certificates) lets you buy or apply one or three months of individual membership. Applying a gift keeps any recurring payment date unchanged.
+
 The settings page has five sections down the left side:
 
 | Section | What it is for |
