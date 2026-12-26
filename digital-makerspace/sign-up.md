@@ -18,6 +18,8 @@ If an admin has already created an account for you, you do not need to sign up. 
 
 Have a [gift certificate](/digital-makerspace/gift-certificates)? Scan its QR code before starting or choose **Gift Certificate** and enter the 14-digit code after signing the agreements. Check the recipient and confirm redemption. Skip the ordinary card and subscription steps. If sign-in or a refresh cleared the code, scan again or type it from the PDF.
 
+If the gift choice is missing or the portal says gifts are unavailable, [ask an admin or Board member for help](/digital-makerspace/troubleshooting#gift-certificates) before paying another way. Scanning alone leaves the gift unused.
+
 On the front page choose **Sign Up**, or the **Sign Up** button beside a membership option. You can also start from a link you were given, such as a partner discount link. Those links pick the right membership and discount for you.
 
 The sign-up form has five steps along the top: **Basic Info**, **Agreements**, **Membership**, **Payment** and **Review**.

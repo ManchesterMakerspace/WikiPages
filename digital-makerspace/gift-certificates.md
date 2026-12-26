@@ -10,6 +10,8 @@ dateCreated: 2026-12-26T05:15:00.000Z
 
 # Gift Certificates
 
+The portal can pause purchases and redemption separately. If you can't buy a gift, you can still check **My purchases** and download an available certificate. If redemption is paused, ask an admin or Board member to help. See [Gift certificate troubleshooting](/digital-makerspace/troubleshooting#gift-certificates).
+
 ## Buy and print a gift
 
 1. Sign in and choose **Gift Certificates** on your own profile. Current and inactive members with billing access can buy gifts. Revoked and suspended accounts cannot.

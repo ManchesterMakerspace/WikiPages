@@ -42,7 +42,9 @@ Open **My Profile** and the **Payment History** tab. It lists the date, amount, 
 
 ### Gift certificates
 
-Open [Gift Certificates](/digital-makerspace/gift-certificates) on your profile to buy, print or redeem a portal gift. Ask an administrator or Board member for help with an older certificate. Check **Payment History** for the **Gift Certificate** row. The $0.00 amount means no money was collected during renewal. **Held until first fob** means your paid months start when staff issue your first fob. For **Held for review**, contact staff. Your regular subscription schedule stays the same.
+Open [Gift Certificates](/digital-makerspace/gift-certificates) on your profile to buy, print or redeem a portal gift. If sales are paused, you can still download an available certificate under **My purchases**. Ask an administrator or Board member for help with an older certificate or when self-service redemption is paused.
+
+Check **Payment History** for the **Gift Certificate** row. The $0.00 amount means no money was collected during renewal. **Held until first fob** means your paid months start when staff issue your first fob. For **Held for review**, contact staff. Your regular subscription schedule stays the same.
 
 ## If a payment fails
 

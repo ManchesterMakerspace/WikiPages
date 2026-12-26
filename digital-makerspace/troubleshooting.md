@@ -23,6 +23,8 @@ When changing a membership expiration, select a **Renewal reason**. If the field
 
 ## Gift certificates
 
+- **No purchase option** — Sales may be paused. Check **My purchases** for existing gifts. If you expect to be able to buy a gift, ask staff to check your account and the purchase setting.
+- **“Self-service gift redemption is paused” or “Gift certificates are unavailable” after scanning** — Ask an admin or Board member for help. The signup payment choice may also be hidden. Scanning does not use the gift. Share only the certificate number in support messages. Keep the code, QR image and PDF private.
 - **No download yet** — Check **Gift Certificates** → **My purchases**. Wait for settlement. A refund request or review blocks downloads and redemption. For an uncertain charge use **Retry same request** if offered. Ask staff to check the original purchase before starting another one.
 - **Code rejected** — Enter the full 14 digits, including leading zeros. The number beside **Certificate No.** is for support. If a scan cleared during login, scan again or type the code. After too many attempts, wait before retrying.
 - **Gift unavailable** — Sign in to the right individual account, sign the agreements, and check **Payment History**. For account changes refresh before retrying. If still blocked, give staff the certificate number or support request ID. Keep the code and QR image private.

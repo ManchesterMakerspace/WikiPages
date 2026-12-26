@@ -25,7 +25,7 @@ Deployment operators can give the portal a background tint by setting `BGCOLOR` 
 ## Slack
 
 - **Slack Channels:** the channel names, without the `#`, that the portal posts to.
-  - **Treasurer Channel:** billing alerts and discount notices.
+  - **Treasurer Channel:** billing alerts, discount notices and gift certificate activity. When a purchase settles, the message includes the certificate number, buyer, price and term. Redemption adds the recipient and new expiration date. If the credit is held, a follow-up gives the date when the member receives their first fob. The redemption code stays private.
   - **RM Channel:** Resource Manager notices, such as checkout requests and reminders. The default is `resource_managers`.
   - **Members Relations Channel:** membership and volunteer approval alerts, and payment announcements. The default is `members_relations`.
   - **Logs Channel:** system logs and alerts about Slack users who are not linked to a member. If a checkout announcement fails with `channel_not_found`, look here for `[SlackChannelNotFound]`. The alert shows the channel name or ID the portal tried. For a failed `chat.update`, check the tool's announcement channel or its shop's Slack channel and confirm the bot has access.
@@ -67,7 +67,14 @@ Below that, each background job shows what it does, when it last ran and whether
 
 - **Two-Factor Authentication Enforcement:** switches to require two-factor sign-in for admins, board members and Resource Managers. When required, a privileged member who has not enrolled is sent to their Security settings after login and cannot use the portal until they enroll. All members may turn on two-factor themselves. See [Log In](/digital-makerspace/log-in).
 - **Open ticket limit** for repair tickets also appears here.
+
+### Maintenance
+
 - **Lock Out New Signups:** sends new visitors to a maintenance page instead of the sign-up form and rejects new registrations. Members who are already part-way through signing up are not affected. Turn it off again when you are done.
+- **Gift Certificate Purchase Enabled** lets eligible members buy a [gift certificate](/digital-makerspace/gift-certificates) with a saved payment method.
+- **Gift Certificate Redemption Enabled** lets members redeem a certificate at signup or on their own profile.
+
+Both gift switches start off. Admins can turn them on or off separately. While a switch is off, only eligible admins and Board members can use that action. They can still help another member redeem a gift. Resource Managers follow the same settings as other members. Turning off either switch leaves existing downloads, refund requests and credits held for a first fob available.
 
 ## Templates
 
