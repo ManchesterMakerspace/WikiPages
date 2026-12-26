@@ -69,6 +69,10 @@ Below that, each background job shows what it does, when it last ran and whether
 
 ## Templates
 
+**Member Orientation** sets the destination for the signup message, Home while members await activation, and the built-in orientation messages. Select **Edit Member Orientation**, enter a shareable HTTP or HTTPS address without credentials, then select **Save Member Orientation**. Clear the field and save to restore the environment default. If the field shows **not set**, members see the original wording without a link.
+
+For a custom welcome email, registration email, finish-joining reminder or member review orientation Slack message, insert `{{member_orientation_link}}` as plain text in the Google document. For example, write “Please complete {{member_orientation_link}} before your visit.” Save the document and select **Refresh**. The placeholder displays **Member Orientation** as a link when configured and as text otherwise. Documents without the placeholder stay unchanged.
+
 Documents such as agreements are kept as Google documents and cached by the portal. Each template shows its status: **Cached**, **Not cached**, **Empty document**, **Using embedded template**, **Permission denied** or **Invalid template**.
 
 - **Refresh** fetches the document again. If a refresh fails, the portal keeps using the last good copy.
