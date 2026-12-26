@@ -1,8 +1,8 @@
 ---
 title: MX Linux Customization
-description: 
+description: Set up a Makerspace computer with MX Linux, the XFCE desktop and shared applications.
 published: true
-date: 2022-05-03T16:06:11.531Z
+date: 2026-12-26T01:10:06.000Z
 tags: 
 editor: undefined
 dateCreated: 2022-05-03T16:02:49.334Z

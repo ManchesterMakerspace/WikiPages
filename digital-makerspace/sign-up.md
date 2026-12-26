@@ -2,7 +2,7 @@
 title: Sign Up
 description: "How to join the Makerspace: create your account, sign the agreements, choose a membership and pay, then get your orientation and key fob."
 published: true
-date: 2026-10-29T18:00:00.000Z
+date: 2026-12-26T01:06:47.000Z
 tags: portal, signup, members
 editor: markdown
 dateCreated: 2019-09-26T11:57:52.044Z
@@ -10,7 +10,7 @@ dateCreated: 2019-09-26T11:57:52.044Z
 
 # Join the Makerspace
 
-You sign up in the member portal at **members.manchestermakerspace.org**. It takes a few minutes. You create your account, sign the agreements, choose a membership, and pay. Then you come to an open house for your orientation and your key fob.
+You sign up in the member portal at [members.manchestermakerspace.org](https://members.manchestermakerspace.org/). It takes a few minutes. You create your account, sign the agreements, choose a membership, and pay. Then you come to an open house for your orientation and your key fob.
 
 If an admin has already created an account for you, you do not need to sign up. Use **Forgot your password?** on the [Log In](/digital-makerspace/log-in) page to set a password.
 
@@ -36,7 +36,7 @@ Choose **Next**.
 
 ## Step 2: Agreements
 
-Read the **Code of Conduct** and the **Member Contract**. Tick the box for each to say you have read and agree, then sign with your mouse or your finger in the signature box. Use **Reset Signature** to start over, then choose **Next**.
+Read the [Code of Conduct](https://docs.google.com/document/d/1fL1Rdr-LmjJnOHDf1d8-Y-W0u-ibAEMz3TBh_b0D6_4) and the **Member Contract**. Tick the box for each to say you have read and agree, then sign with your mouse or your finger in the signature box. Use **Reset Signature** to start over, then choose **Next**.
 
 ![Agreements](/images/signup/step2-agreements.png){width=700px}
 
@@ -62,8 +62,8 @@ Check **Member Info**, **Selected Membership** and **Payment Method**. Use **Edi
 
 You arrive on the portal's [Home page](/digital-makerspace/members/home-and-navigation) with a **Welcome!** message. Then:
 
-1. **Accept your Slack invitation** (check your email) and your Google Drive invitation, once they arrive.
-2. **Come to an open house** to complete your [orientation](/our-facilities/orientation) and receive your key fob. Open house is on Mondays from 6 to 8pm. You can also ask in **#discuss-talk-to-the-board** on Slack.
+1. **Come to an open house** with photo ID to complete [orientation](/our-facilities/orientation) and receive your key fob. [Check the calendar](https://manchestermakerspace.org/calendar) for Monday evening times. If you need another time, [contact us](https://manchestermakerspace.org/contact).
+2. **Check your email for invitations.** Slack invitations go out once membership is active. Google Drive also requires a registered key fob. [What to do if an invitation is missing](/digital-makerspace/troubleshooting#i-never-got-my-slack-or-google-drive-invitation).
 3. **Request tool checkouts** for the tools you want to use. See [Request a Tool Checkout](/digital-makerspace/members/request-a-checkout).
 
 Your membership starts when you receive your key fob, not when you pay, so you do not lose any membership time while you wait. Any payments you made before then are applied to it. If you joined through a class, your membership starts when the class is held or when your key fob is issued.

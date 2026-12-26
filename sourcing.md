@@ -1,8 +1,8 @@
 ---
 title: Where To Get Things, And Things We Like
-description: 
+description: Find suppliers for project materials, member discounts and items the Makerspace can use.
 published: true
-date: 2026-04-13T16:51:21.151Z
+date: 2026-12-26T01:10:06.000Z
 tags: 
 editor: undefined
 dateCreated: 2021-02-16T19:46:59.828Z
@@ -31,10 +31,12 @@ dateCreated: 2021-02-16T19:46:59.828Z
 
 You might be suprised what you can get off of **eBay**, and **flea markets**.
 
-# Where We're Not So Sure
+## Where We're Not So Sure
 Ownerships of plastic supply companies have changed up recently. If anyone has sourced plastic lately, we'd like to know where's best. We would love to find somewhere that stocks PETG.
 
-# Tool Reccomendations
+<a id="tool-reccomendations"></a>
+
+## Tool Recommendations
 
 ### Drillbits
 - Cobalt steel drillbits are the best quality and last a long time; they are a worthwhile investment if kept properly.
@@ -48,7 +50,7 @@ Ownerships of plastic supply companies have changed up recently. If anyone has s
 - [FastCap GluBot Series](https://www.fastcap.com/product/glubot-family)
 - Mitutoyo digital calipers, the ones with AOS, are actually worth buying if you want digital calipers.
 
-# What Should I Make X From?
+## What Should I Make X From?
 [MakeItFrom](https://makeitfrom.com) can help select material based on numbers if you understand what those properties mean.
 
 ### Billet / Sheet Plastic

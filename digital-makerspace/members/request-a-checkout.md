@@ -2,7 +2,7 @@
 title: Request a Tool Checkout
 description: How members request a tool checkout, by QR code, through the member portal, or in Slack.
 published: true
-date: 2026-10-16T01:33:11.499Z
+date: 2026-12-26T01:10:06.000Z
 tags: portal, checkout, members
 editor: markdown
 dateCreated: 2026-10-16T01:33:11.499Z
@@ -23,7 +23,7 @@ to enlarge it. For more photos, use **Next**, **Previous** or the thumbnails.
 
 The public tool page displays one gallery photo picked each day. A tool
 without photos can still be found or checked out. You can contribute
-through a [Ledger photo quest](/digital-makerspace/slack/tool-photo-quests).
+through a Ledger photo quest.
 
 ## Before you start
 

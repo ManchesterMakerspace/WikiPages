@@ -2,7 +2,7 @@
 title: Add and Manage Tools and Shops (and Print the Checkout Required Sign)
 description: Add and manage tools and shops, and print the Checkout Required sign.
 published: true
-date: 2026-10-16T01:33:11.499Z
+date: 2026-12-26T01:10:06.000Z
 tags: portal, tools, shops, resource-managers, checkout
 editor: markdown
 dateCreated: 2026-10-16T01:33:11.499Z
@@ -38,7 +38,7 @@ using approver access alone.
 
 A missing Slack file is removed automatically and reported in the
 interface log channel. If the image is still needed, upload a new copy.
-A direct upload leaves the current [Ledger quest](/digital-makerspace/slack/tool-photo-quests)
+A direct upload leaves the current Ledger quest
 open until the next weekly cutoff.
 
 ## Add a tool
