@@ -139,6 +139,16 @@ The portal does not check someone out again over a revoked record. Tell the boar
 
 ## Board and admins
 
+### Tool photo uploads keep saying “Photo service unavailable. Please retry.”
+
+Ask the portal operator to check the Rails log for `[ToolPhoto] upload failed`
+at the time of the upload. If the log includes `MissingScope`, a Slack app
+admin needs to open the existing Member Portal app in [Slack Apps](https://api.slack.com/apps).
+Under **OAuth & Permissions** → **Bot Token Scopes**, grant `files:write`
+for uploads and `files:read` for viewing. Choose **Reinstall to Workspace**
+and approve the change. Have the operator confirm the portal uses the current
+bot token, then upload and open a photo in the gallery. Keep tokens out of chat.
+
 ### Reinstate someone after a revoked checkout
 
 A revoked checkout stays as a record and blocks a new request or checkout. Admins and board members can lift this from **Tool Checkouts** > **Checkout Roster**: set **Status** to *Revoked only*, tick the row and click **Reinstate Checkout**, then give a reason. The revoked record is kept and a new active checkout is added. The old row then shows a grey *Reinstated* status (filter by **Status** > *Reinstated* to see both rows), and the **Notes** column shows the revocation and reinstatement reasons to approvers, Resource Managers, board and admins only. See [Revoke a checkout](/digital-makerspace/approvers/revoke-a-checkout#reinstate-a-revoked-checkout-admins-and-board).
