@@ -23,9 +23,16 @@ When changing a membership expiration, select a **Renewal reason**. If the field
 
 ## Gift certificates
 
+- **No download yet** — Check **Gift Certificates** → **My purchases**. Wait for settlement. A refund request or review blocks downloads and redemption. For an uncertain charge use **Retry same request** if offered. Ask staff to check the original purchase before starting another one.
+- **Code rejected** — Enter the full 14 digits, including leading zeros. The number beside **Certificate No.** is for support. If a scan cleared during login, scan again or type the code. After too many attempts, wait before retrying.
+- **Gift unavailable** — Sign in to the right individual account, sign the agreements, and check **Payment History**. For account changes refresh before retrying. If still blocked, give staff the certificate number or support request ID. Keep the code and QR image private.
+- **Cannot delete the purchaser** — Check **Billing** → **Gift Certificates** for pending or unclaimed purchases before cleaning up a duplicate account.
+
+### Older certificates
+
 For “This gift certificate has already been redeemed.” ask staff to check **Payment History**, **Transactions** and **Audit Log**. A held gift is already reserved. A five-character reference also matches the end of a longer number, even when the shorter reference was entered first. Different full numbers can share those last five characters. Verify the original number before retrying.
 
-For an invalid reference, use only 1–64 letters or digits without the GIFT- prefix. **Gift Certificate** is available only in **Renew Membership** for individuals. If your gift is held after you receive a fob, ask an administrator to review the original transaction. Do not submit another renewal.
+For an invalid legacy reference, use only 1–64 letters or digits without the GIFT- prefix. **Gift Certificate** is available only in **Renew Membership** for individuals. If your gift is held after you receive a fob, ask an administrator to review the original transaction. Do not submit another renewal.
 
 If **Delete Account** says the member has a held gift certificate, check **Payment History** to confirm which account holds the gift. Keep that account for the first fob assignment. If the gift was recorded on the wrong account, ask an administrator to review it before deleting either account.
 

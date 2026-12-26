@@ -69,6 +69,8 @@ Below that, each background job shows what it does, when it last ran and whether
 
 ## Templates
 
+Admins can change **Gift certificate — Authorized By** to print a name or title on new certificates. Use one line of up to 80 printable Western European characters. Clear the field to use **Manchester Makerspace**. Existing certificates keep the text saved at checkout, including on reprints.
+
 Documents such as agreements are kept as Google documents and cached by the portal. Each template shows its status: **Cached**, **Not cached**, **Empty document**, **Using embedded template**, **Permission denied** or **Invalid template**.
 
 - **Refresh** fetches the document again. If a refresh fails, the portal keeps using the last good copy.
