@@ -68,5 +68,6 @@ See [street parking, member spaces and the overflow map](/our-facilities#parking
 
 - **Damaged or missing equipment** — [Report the problem](/digital-makerspace/members/report-a-problem).
 - **Portal trouble** — [Try these fixes](/digital-makerspace/troubleshooting) or [get help signing in](/digital-makerspace/log-in).
+- **Slack trouble** — [Check Slack’s service status](https://slack-status.com/) or [reset your Slack password](https://slack.com/help/articles/201909068-Reset-your-password).
 - **Membership or access** — Ask in **#discuss-talk-to-the-board** on Slack or [contact the Makerspace](https://manchestermakerspace.org/contact).
 - **Conduct concern** — Speak directly to a Resource Manager or board member right away. See the [Code of Conduct](https://docs.google.com/document/d/1fL1Rdr-LmjJnOHDf1d8-Y-W0u-ibAEMz3TBh_b0D6_4).

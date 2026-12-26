@@ -62,8 +62,8 @@ Check **Member Info**, **Selected Membership** and **Payment Method**. Use **Edi
 
 You arrive on the portal's [Home page](/digital-makerspace/members/home-and-navigation) with a **Welcome!** message. Then:
 
-1. **Accept your Slack invitation** (check your email) and your Google Drive invitation, once they arrive.
-2. **Come to an open house** to complete your [orientation](/our-facilities/orientation) and receive your key fob. Bring a photo ID. [Check the calendar](https://manchestermakerspace.org/calendar) for Monday evening times. If you need another time, [contact us](https://manchestermakerspace.org/contact) or ask in **#discuss-talk-to-the-board** on Slack.
+1. **Come to an open house** with photo ID to complete [orientation](/our-facilities/orientation) and receive your key fob. [Check the calendar](https://manchestermakerspace.org/calendar) for Monday evening times. If you need another time, [contact us](https://manchestermakerspace.org/contact).
+2. **Check your email for invitations.** Slack invitations go out once membership is active. Google Drive also requires a registered key fob. [What to do if an invitation is missing](/digital-makerspace/troubleshooting#i-never-got-my-slack-or-google-drive-invitation).
 3. **Request tool checkouts** for the tools you want to use. See [Request a Tool Checkout](/digital-makerspace/members/request-a-checkout).
 
 Your membership starts when you receive your key fob, not when you pay, so you do not lose any membership time while you wait. Any payments you made before then are applied to it. If you joined through a class, your membership starts when the class is held or when your key fob is issued.
