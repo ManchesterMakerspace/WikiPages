@@ -1,8 +1,8 @@
 ---
 title: Where To Get Things, And Things We Like
-description: 
+description: Find suppliers for project materials, member discounts and items the Makerspace can use.
 published: true
-date: 2026-04-13T16:51:21.151Z
+date: 2026-12-26T01:10:06.000Z
 tags: 
 editor: undefined
 dateCreated: 2021-02-16T19:46:59.828Z

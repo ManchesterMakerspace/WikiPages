@@ -2,7 +2,7 @@
 title: "Troubleshooting: Tool Checkouts"
 description: Fixes for common tool checkout problems, for members, approvers, board and admins.
 published: true
-date: 2026-10-16T01:33:11.499Z
+date: 2026-12-26T01:10:06.000Z
 tags: portal, checkout, troubleshooting
 editor: markdown
 dateCreated: 2026-10-16T01:33:11.499Z
@@ -32,7 +32,7 @@ JPEG or PNG under 10 MiB and at most 25 megapixels. For a temporary service
 error, retry with the current preview. If problems persist, tell an admin
 which tool and workshop you selected.
 
-For a [Ledger photo quest](/digital-makerspace/slack/tool-photo-quests),
+For a Ledger photo quest,
 reopen the quest to check its current deadline. Submit again before cutoff
 if validation failed. Keep your file in Slack until review finishes.
 
