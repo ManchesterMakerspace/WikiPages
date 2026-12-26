@@ -60,6 +60,8 @@ Check **Member Info**, **Selected Membership** and **Payment Method**. Use **Edi
 
 ## After you sign up
 
+On the **Welcome!** screen, follow **in-person orientation** when linked. If you have paid and are waiting for activation, you can find the link again on Home. You can also read [New Member Orientation](/our-facilities/orientation).
+
 You arrive on the portal's [Home page](/digital-makerspace/members/home-and-navigation) with a **Welcome!** message. Then:
 
 1. **Accept your Slack invitation** (check your email) and your Google Drive invitation, once they arrive.

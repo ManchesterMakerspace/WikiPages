@@ -34,6 +34,8 @@ Home has four parts, from top to bottom.
 
 ### Your membership
 
+While your membership is **Awaiting activation**, use **Member Orientation** on Home to find orientation details if the link is available. On the **Welcome!** screen, look for the **in-person orientation** link in the opening paragraph.
+
 This summary shows:
 
 - **Membership:** your type. **Individual subscription** if you pay by subscription, **Earned membership** if you earn your membership through volunteering, **Prepaid membership** if you paid up front, or **No membership**.
