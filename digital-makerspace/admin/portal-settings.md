@@ -2,7 +2,7 @@
 title: Portal Settings
 description: "For admins: what each tab of Portal Settings controls, including Slack channels, volunteer settings, scheduled jobs, two-factor enforcement and document templates."
 published: true
-date: 2026-12-27T17:13:00.000Z
+date: 2026-12-27T20:31:00.000Z
 tags: portal, admin, settings
 editor: markdown
 dateCreated: 2026-10-23T12:00:00.000Z
@@ -76,7 +76,9 @@ Below that, each background job shows what it does, when it last ran and whether
 
 Both gift switches start off. Admins can turn them on or off separately. While a switch is off, only eligible admins and Board members can use that action. They can still help another member redeem a gift. Resource Managers follow the same settings as other members. Turning off either switch leaves existing downloads, refund requests and credits held for a first fob available.
 
-If you cannot turn a switch on, read the warning next to it. Hover over the switch or tab to it to see the same explanation. For example, if a required index is missing, ask the portal operator to check the database and run `bundle exec rake db:gift_certificate_indexes`. For a key warning, ask the operator to check the original key in secure storage. Never send keys in a ticket.
+If you cannot turn a switch on, read the warning next to it. Hover over the switch or tab to it to see the same explanation. If a required index is missing, ask the portal operator to check the database and run `bundle exec rake db:gift_certificate_indexes`.
+
+For a key warning, tell the portal operator the variable name and the warning. **Missing** means the portal cannot find that variable. **Malformed** means the variable is set but the value is empty or in the wrong format. **Must be different** means both keys have the same value. If certificates have already been issued, ask the operator to restore the original keys from secure storage. Never send key values in a ticket.
 
 **On · Blocked** means the setting is saved but the action is unavailable. Leave it on to resume automatically when the problem is fixed, or turn it off to keep the action paused. Use **Recheck configuration** to check again. If a check could not finish, choose **Retry**.
 
