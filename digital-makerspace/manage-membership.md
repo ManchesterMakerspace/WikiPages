@@ -2,7 +2,7 @@
 title: Manage Membership
 description: How to start, change, cancel or pay for your membership, and how to change or remove a payment method.
 published: true
-date: 2026-10-21T19:00:00.000Z
+date: 2026-12-27T17:21:00.000Z
 tags: portal, membership, members, subscriptions
 editor: markdown
 dateCreated: 2019-09-26T12:00:00.000Z
@@ -11,6 +11,8 @@ dateCreated: 2019-09-26T12:00:00.000Z
 # Manage Membership
 
 You manage your membership in your account settings. Sign in to the member portal at **members.manchestermakerspace.org**, then open **Account Settings** from your Home page or your profile. You can also choose **Subscriptions** or **Payment Methods** straight from the portal menu.
+
+On **Home**, use the available links under [Gift Certificates](/digital-makerspace/gift-certificates) to buy or apply one or three months of individual membership. You can also open **Gift Certificates** on your profile. Applying a gift keeps your recurring payment date unchanged.
 
 The settings page has five sections down the left side:
 

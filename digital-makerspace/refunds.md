@@ -16,6 +16,8 @@ Payments are generally not refunded. To avoid being charged for a membership per
 
 If you believe you are owed a refund, email **contact@manchestermakerspace.org** and explain what happened. If your question is about something else, ask in **#discuss-talk-to-the-board** on Slack.
 
+For an unused [portal gift](/digital-makerspace/gift-certificates), open **Gift Certificates** and choose **Request refund** in **My purchases**. All copies are blocked during review. Staff can refund the full purchase or deny the request. Once redeemed, even before the first fob, a gift cannot be refunded.
+
 Gift certificate redemptions show $0.00. You cannot request a refund on that row. For a mistake, contact staff with the transaction ID shown in **View Transaction**.
 
 ## Review your payment history

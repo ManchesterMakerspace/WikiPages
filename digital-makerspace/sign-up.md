@@ -16,6 +16,10 @@ If an admin has already created an account for you, you do not need to sign up. 
 
 ## Start
 
+Have a [gift certificate](/digital-makerspace/gift-certificates)? Scan its QR code before starting or choose **Gift Certificate** and enter the 14-digit code after signing the agreements. Check the recipient and confirm redemption. Skip the ordinary card and subscription steps. If sign-in or a refresh cleared the code, scan again or type it from the PDF.
+
+If the gift choice is missing or the portal says gifts are unavailable, [ask an admin or Board member for help](/digital-makerspace/troubleshooting#gift-certificates) before paying another way. Scanning alone leaves the gift unused.
+
 On the front page choose **Sign Up**, or the **Sign Up** button beside a membership option. You can also start from a link you were given, such as a partner discount link. Those links pick the right membership and discount for you.
 
 The sign-up form has five steps along the top: **Basic Info**, **Agreements**, **Membership**, **Payment** and **Review**.
@@ -69,6 +73,8 @@ You arrive on the portal's [Home page](/digital-makerspace/members/home-and-navi
 Your membership starts when you receive your key fob, not when you pay, so you do not lose any membership time while you wait. Any payments you made before then are applied to it. If you joined through a class, your membership starts when the class is held or when your key fob is issued.
 
 ### Reminder emails
+
+Redeeming a gift counts as payment even while your term is held. Your reminder will be about picking up your first fob. You do not need to pay again.
 
 If you sign up and do not pay or pick up a key fob, the portal emails you a reminder about a week after you sign up and another two weeks after that, and sends a Slack message if you are on Slack. If you have paid but not yet picked up your fob, you get the same kind of reminder starting about a week after your first payment. The reminders stop as soon as you have a fob, and nothing is sent more than 30 days after you sign up or pay. Bring a photo ID to the open house.
 

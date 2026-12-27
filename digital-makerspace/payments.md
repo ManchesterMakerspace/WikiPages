@@ -2,7 +2,7 @@
 title: Making Payments
 description: How to pay dues and invoices in the member portal, and how recurring subscription payments work.
 published: true
-date: 2026-10-21T19:00:00.000Z
+date: 2026-12-27T17:21:00.000Z
 tags: portal, payments, members
 editor: markdown
 dateCreated: 2020-01-22T14:06:34.116Z
@@ -42,7 +42,9 @@ Open **My Profile** and the **Payment History** tab. It lists the date, amount, 
 
 ### Gift certificates
 
-Ask an administrator or Board member to apply a certificate to your individual membership. Check **Payment History** for the **Gift Certificate** row. The $0.00 amount means no money was collected during renewal. **Held until first fob** means your paid months start when staff issue your first fob. For **Held for review**, contact staff. Your regular subscription schedule stays the same.
+On **Home**, look above **Open unpaid invoices** for **Buy a gift certificate** or **Redeem a gift certificate**. Only available actions appear. Open [Gift Certificates](/digital-makerspace/gift-certificates) on your profile to download or print a gift from **My purchases**, even when sales are paused. Ask an administrator or Board member for help with an older certificate or when self-service redemption is paused.
+
+Check **Payment History** for the **Gift Certificate** row. The $0.00 amount means no money was collected during renewal. **Held until first fob** means your paid months start when staff issue your first fob. For **Held for review**, contact staff. Your regular subscription schedule stays the same.
 
 ## If a payment fails
 
