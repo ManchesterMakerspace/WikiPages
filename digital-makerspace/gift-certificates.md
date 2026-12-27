@@ -2,7 +2,7 @@
 title: Gift Certificates
 description: Buy, print or redeem one or three months of individual membership, and find help with a payment or a code.
 published: true
-date: 2026-12-27T17:13:00.000Z
+date: 2026-12-27T21:02:00.000Z
 tags: portal, payments, members
 editor: markdown
 dateCreated: 2026-12-26T05:15:00.000Z
@@ -21,6 +21,12 @@ The portal can pause purchases and redemption separately. If you can't buy a gif
 5. Print the color certificate on letter paper or give the PDF privately to the recipient. Reprinting gives you another copy of the same certificate.
 
 Anyone with the code or QR image can use the gift. Keep both private. Use the certificate number when contacting staff. Never send the PDF or code in a support message.
+
+## Check a purchase
+
+**My purchases** lists your newest gift first. The total and counts by status cover all pages. Select **Refresh purchases** to check for updates.
+
+Payments that are pending, failed or under review appear in red. Wait for a pending payment to settle. If a payment failed or is under review, check with staff before trying again. When the certificate shows **Available**, you can download it.
 
 ## Use a certificate
 
