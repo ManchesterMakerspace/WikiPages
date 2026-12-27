@@ -2,7 +2,7 @@
 title: The Member Portal Home Page and Menu
 description: What you see after you sign in to the member portal, what each part of the Home page does, and where to find everything in the menu.
 published: true
-date: 2026-10-21T12:00:00.000Z
+date: 2026-12-27T17:13:00.000Z
 tags: portal, members, navigation
 editor: markdown
 dateCreated: 2026-10-21T12:00:00.000Z
@@ -49,6 +49,10 @@ Tasks and events you can take part in to help run the makerspace. Volunteer acti
 ### Available safety checkouts
 
 The tools you can ask to be checked out on. Each shows the tool and its shop, any note from the shop's Resource Manager, and a **Request Safety Checkout** button. See [Request a Tool Checkout](/digital-makerspace/members/request-a-checkout).
+
+### 🎁 Gift Certificates
+
+**Buy a gift certificate** opens the purchase form. **Redeem a gift certificate** opens the form for your 14-digit code. Home shows only the actions available to your account. If neither is available, the section is hidden. To find a previous purchase, open **Gift Certificates** on your profile and look under **My purchases**. See [Gift Certificates](/digital-makerspace/gift-certificates).
 
 ### Open unpaid invoices
 

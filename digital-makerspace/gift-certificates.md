@@ -2,7 +2,7 @@
 title: Gift Certificates
 description: Buy, print or redeem one or three months of individual membership, and find help with a payment or a code.
 published: true
-date: 2026-12-26T05:15:00.000Z
+date: 2026-12-27T17:13:00.000Z
 tags: portal, payments, members
 editor: markdown
 dateCreated: 2026-12-26T05:15:00.000Z
@@ -14,8 +14,8 @@ The portal can pause purchases and redemption separately. If you can't buy a gif
 
 ## Buy and print a gift
 
-1. Sign in and choose **Gift Certificates** on your own profile. Current and inactive members with billing access can buy gifts. Revoked and suspended accounts cannot.
-2. Under **Buy a gift**, choose **1 month** or **3 months** and a saved payment method. If you need one, add it in **Payment Methods**. You pay the regular subscription price for that term once. Discounts and promotions do not apply.
+1. Sign in and choose **Buy a gift certificate** on **Home**, above **Open unpaid invoices**. You can also choose **Gift Certificates** on your own profile. Current and inactive members with billing access can buy gifts. Revoked and suspended accounts cannot.
+2. Under **Buy a gift**, choose an available term (**1 month** or **3 months**) and a saved payment method. If you need one, add it in **Payment Methods**. You pay the regular subscription price for that term once. Discounts and promotions do not apply.
 3. Select **Buy certificate** and confirm the amount. Check **My purchases** before trying again if the page closes or the payment is pending. A pending payment cannot be used yet.
 4. When the payment settles, the portal sends you an email. Sign in and use **Download PDF** in **My purchases**. In the Android app, choose a private location and tap **Save**. If you cancel, you can choose **Download PDF** again.
 5. Print the color certificate on letter paper or give the PDF privately to the recipient. Reprinting gives you another copy of the same certificate.
@@ -26,7 +26,7 @@ Anyone with the code or QR image can use the gift. Keep both private. Use the ce
 
 **New members** can scan the QR code and complete [Sign Up](/digital-makerspace/sign-up), including the agreements. Choose **Gift Certificate** if entering the code by hand. You can use the gift without adding a payment method or starting a subscription.
 
-**Already have an account?** Sign in to that account. Choose **Gift Certificates** and go to **Redeem a gift**. You can use a certificate you bought yourself.
+**Already have an account?** Sign in to that account and choose **Redeem a gift certificate** on **Home**. You can also open **Gift Certificates** on your profile and go to **Redeem a gift**. You can use a certificate you bought yourself.
 
 Check the name on screen. Enter all 14 digits, including any leading zeros, if the scan did not fill them in. Select **Redeem certificate**, check the recipient again, then choose **Redeem**. Scanning by itself leaves the gift unused.
 

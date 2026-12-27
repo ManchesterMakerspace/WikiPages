@@ -2,7 +2,7 @@
 title: Troubleshooting
 description: Why didn't that work? Quick answers for members about logging in, payments, key fobs, invitations, checkouts and rentals.
 published: true
-date: 2026-11-22T00:00:00.000Z
+date: 2026-12-27T17:13:00.000Z
 tags: troubleshooting, members, help
 editor: markdown
 dateCreated: 2020-01-22T13:33:00.704Z
@@ -23,7 +23,8 @@ When changing a membership expiration, select a **Renewal reason**. If the field
 
 ## Gift certificates
 
-- **No purchase option** — Sales may be paused. Check **My purchases** for existing gifts. If you expect to be able to buy a gift, ask staff to check your account and the purchase setting.
+- **Missing links on Home** — Home shows **Gift Certificates** above **Open unpaid invoices** only when you can buy or redeem a gift. The two actions can be paused separately. If only one term is offered, the other price may be unavailable. Check **My purchases** on your profile for existing gifts. Ask staff to check your account if you expected a link.
+- **A gift switch is greyed out or says “On · Blocked”** — Admins and Board members can check **Member access** at `/gift-certificates`. See [Maintenance](/digital-makerspace/admin/portal-settings#maintenance) for how to check again after a repair.
 - **“Self-service gift redemption is paused” or “Gift certificates are unavailable” after scanning** — Ask an admin or Board member for help. The signup payment choice may also be hidden. Scanning does not use the gift. Share only the certificate number in support messages. Keep the code, QR image and PDF private.
 - **No download yet** — Check **Gift Certificates** → **My purchases**. Wait for settlement. A refund request or review blocks downloads and redemption. For an uncertain charge use **Retry same request** if offered. Ask staff to check the original purchase before starting another one.
 - **Code rejected** — Enter the full 14 digits, including leading zeros. The number beside **Certificate No.** is for support. If a scan cleared during login, scan again or type the code. After too many attempts, wait before retrying.

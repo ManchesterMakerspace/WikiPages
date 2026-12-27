@@ -2,7 +2,7 @@
 title: Portal Settings
 description: "For admins: what each tab of Portal Settings controls, including Slack channels, volunteer settings, scheduled jobs, two-factor enforcement and document templates."
 published: true
-date: 2026-10-23T12:00:00.000Z
+date: 2026-12-27T17:13:00.000Z
 tags: portal, admin, settings
 editor: markdown
 dateCreated: 2026-10-23T12:00:00.000Z
@@ -75,6 +75,12 @@ Below that, each background job shows what it does, when it last ran and whether
 - **Gift Certificate Redemption Enabled** lets members redeem a certificate at signup or on their own profile.
 
 Both gift switches start off. Admins can turn them on or off separately. While a switch is off, only eligible admins and Board members can use that action. They can still help another member redeem a gift. Resource Managers follow the same settings as other members. Turning off either switch leaves existing downloads, refund requests and credits held for a first fob available.
+
+If you cannot turn a switch on, read the warning next to it. Hover over the switch or tab to it to see the same explanation. For example, if a required index is missing, ask the portal operator to check the database and run `bundle exec rake db:gift_certificate_indexes`. For a key warning, ask the operator to check the original key in secure storage. Never send keys in a ticket.
+
+**On · Blocked** means the setting is saved but the action is unavailable. Leave it on to resume automatically when the problem is fixed, or turn it off to keep the action paused. Use **Recheck configuration** to check again. If a check could not finish, choose **Retry**.
+
+Admins and Board members can open `/gift-certificates` directly. **Member access** shows both switches and any problems even when gifts are turned off. The green check confirms configuration. Below it, `GIFT_CERTIFICATE_PLAN_1` and `GIFT_CERTIFICATE_PLAN_3` show the plan IDs in use and whether each is a default or override. If only one term has a valid price, members can still buy that term when sales are enabled. A global sales pause stops purchases for everyone.
 
 ## Templates
 
