@@ -5,7 +5,7 @@ published: true
 date: 2026-12-26T01:09:55.000Z
 tags: portal, index
 editor: markdown
-dateCreated: 2019-09-26T12:24:20.193Z
+dateCreated: '2019-09-26T12:24:20.193Z'
 ---
 
 # The Member Portal
@@ -16,9 +16,9 @@ dateCreated: 2019-09-26T12:24:20.193Z
 
 ## For everyone
 
-- [Sign up and join](/digital-makerspace/sign-up)
-- [Log in or reset a password](/digital-makerspace/log-in)
-- [Read common questions about the Makerspace](/FAQ)
+- [Sign Up](/digital-makerspace/sign-up)
+- [Log In](/digital-makerspace/log-in)
+- [FAQ](/faq)
 
 ## For members
 

@@ -1,11 +1,17 @@
 ---
 title: Rent a Storage Space
-description: How members rent a tote, shelf or other storage space through the member portal, from the QR code or the portal.
+description: >-
+  How members rent a tote, shelf or other storage space through the member
+  portal, from the QR code or the portal.
 published: true
-date: 2026-10-20T12:00:00.000Z
-tags: portal, rentals, members, storage
+date: '2026-10-20T12:00:00.000Z'
+tags:
+  - portal
+  - rentals
+  - members
+  - storage
 editor: markdown
-dateCreated: 2026-10-20T12:00:00.000Z
+dateCreated: '2026-10-20T12:00:00.000Z'
 ---
 
 # Rent a Storage Space

@@ -1,11 +1,17 @@
 ---
 title: Earned Memberships
-description: How admins and board members set up and manage earned memberships, which members keep by doing agreed activities instead of paying.
+description: >-
+  How admins and board members set up and manage earned memberships, which
+  members keep by doing agreed activities instead of paying.
 published: true
-date: 2026-10-22T12:00:00.000Z
-tags: portal, admin, earned-memberships, board
+date: '2026-10-22T12:00:00.000Z'
+tags:
+  - portal
+  - admin
+  - earned-memberships
+  - board
 editor: markdown
-dateCreated: 2026-10-22T12:00:00.000Z
+dateCreated: '2026-10-22T12:00:00.000Z'
 ---
 
 # Earned Memberships

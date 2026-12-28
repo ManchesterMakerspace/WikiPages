@@ -1,11 +1,17 @@
 ---
 title: Partner Discounts
-description: How to create a discount for a partner organization's members, give them a sign-up link that applies it, and bill the partner.
+description: >-
+  How to create a discount for a partner organization's members, give them a
+  sign-up link that applies it, and bill the partner.
 published: true
-date: 2026-10-22T14:00:00.000Z
-tags: partnerships, billing, admin, board
+date: '2026-10-22T14:00:00.000Z'
+tags:
+  - partnerships
+  - billing
+  - admin
+  - board
 editor: markdown
-dateCreated: 2026-10-22T14:00:00.000Z
+dateCreated: '2026-10-22T14:00:00.000Z'
 ---
 
 # Partner Discounts

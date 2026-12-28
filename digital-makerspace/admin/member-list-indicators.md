@@ -1,11 +1,16 @@
 ---
 title: Member List Indicators
-description: "For admins and the board: what the status, email, Slack, Drive and two-factor indicators on the Members list and a member's profile mean."
+description: >-
+  For admins and the board: what the status, email, Slack, Drive and two-factor
+  indicators on the Members list and a member's profile mean.
 published: true
-date: 2026-10-29T18:00:00.000Z
-tags: portal, admin, members
+date: '2026-10-29T18:00:00.000Z'
+tags:
+  - portal
+  - admin
+  - members
 editor: markdown
-dateCreated: 2026-10-29T18:00:00.000Z
+dateCreated: '2026-10-29T18:00:00.000Z'
 ---
 
 # Member List Indicators

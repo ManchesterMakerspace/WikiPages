@@ -5,7 +5,7 @@ published: true
 date: 2026-12-26T01:09:55.000Z
 tags: 
 editor: markdown
-dateCreated: 2026-10-21T02:58:48.613Z
+dateCreated: '2026-10-21T02:58:48.613Z'
 ---
 
 # Welcome to Manchester Makerspace
@@ -17,6 +17,9 @@ We’re a volunteer-run workshop at **36 Old Granite Street in Manchester, NH**.
 ## Plan a visit or join
 
 [Plan your first visit](/info) · [Find parking](/our-facilities) · [Join online](/digital-makerspace/sign-up) · [Get oriented and pick up your key fob](/our-facilities/orientation)
+- **Ask the board:** post in #discuss-talk-to-the-board on Slack, or stop in at an open house. See the [FAQ](/faq).
+- **A shop question:** post in that shop's Slack channel and @mention the Resource Manager, rather than sending a direct message. Volunteers have day jobs, so a public question often gets the fastest answer.
+- **Is Slack down?** [Slack status](https://slack-status.com/). **Forgot your Slack password?** [Reset it here](https://slack.com/help/articles/201909068-Reset-your-password).
 
 <a id="tools-and-shops"></a>
 

@@ -5,7 +5,7 @@ published: true
 date: 2026-12-26T01:06:47.000Z
 tags: volunteer, bounties, cleanup
 editor: markdown
-dateCreated: 2020-02-03T21:30:35.522Z
+dateCreated: '2020-02-03T21:30:35.522Z'
 ---
 
 # Volunteering at the Makerspace

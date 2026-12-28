@@ -1,11 +1,13 @@
 ---
 title: Request a Tool Checkout
-description: How members request a tool checkout, by QR code, through the member portal, or in Slack.
+description: >-
+  How members request a tool checkout, by QR code, through the member portal, or
+  in Slack.
 published: true
 date: 2026-12-26T01:10:06.000Z
 tags: portal, checkout, members
 editor: markdown
-dateCreated: 2026-10-16T01:33:11.499Z
+dateCreated: '2026-10-16T01:33:11.499Z'
 ---
 
 # Request a Tool Checkout

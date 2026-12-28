@@ -2,10 +2,14 @@
 title: Weekly Tool Photo Quests
 description: Contribute a tool picture to the gallery through The Ledger.
 published: false
-date: 2026-12-11T00:00:00.000Z
-tags: slack, ledger, tools, members
+date: '2026-12-11T00:00:00.000Z'
+tags:
+  - slack
+  - ledger
+  - tools
+  - members
 editor: markdown
-dateCreated: 2026-12-11T00:00:00.000Z
+dateCreated: '2026-12-11T00:00:00.000Z'
 ---
 
 # Weekly Tool Photo Quests

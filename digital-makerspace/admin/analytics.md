@@ -1,11 +1,17 @@
 ---
 title: Analytics
-description: "For admins and board members: the Analytics page shows membership, volunteer and door activity charts."
+description: >-
+  For admins and board members: the Analytics page shows membership, volunteer
+  and door activity charts.
 published: true
-date: 2026-10-23T14:00:00.000Z
-tags: portal, admin, board, analytics
+date: '2026-10-23T14:00:00.000Z'
+tags:
+  - portal
+  - admin
+  - board
+  - analytics
 editor: markdown
-dateCreated: 2026-10-23T14:00:00.000Z
+dateCreated: '2026-10-23T14:00:00.000Z'
 ---
 
 # Analytics

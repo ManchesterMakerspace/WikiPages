@@ -2,10 +2,13 @@
 title: Eventbrite records
 description: Viewing imported events, orders and attendance in the member portal.
 published: true
-date: 2026-11-16T00:00:00.000Z
-tags: portal, resource-managers, eventbrite
+date: '2026-11-16T00:00:00.000Z'
+tags:
+  - portal
+  - resource-managers
+  - eventbrite
 editor: markdown
-dateCreated: 2026-11-13T07:00:00.000Z
+dateCreated: '2026-11-13T07:00:00.000Z'
 ---
 
 # Eventbrite records

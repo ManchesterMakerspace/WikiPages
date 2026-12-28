@@ -1,11 +1,16 @@
 ---
 title: The Member Portal Home Page and Menu
-description: What you see after you sign in to the member portal, what each part of the Home page does, and where to find everything in the menu.
+description: >-
+  What you see after you sign in to the member portal, what each part of the
+  Home page does, and where to find everything in the menu.
 published: true
-date: 2026-10-21T12:00:00.000Z
-tags: portal, members, navigation
+date: '2026-10-21T12:00:00.000Z'
+tags:
+  - portal
+  - members
+  - navigation
 editor: markdown
-dateCreated: 2026-10-21T12:00:00.000Z
+dateCreated: '2026-10-21T12:00:00.000Z'
 ---
 
 # The Member Portal Home Page and Menu
@@ -33,6 +38,8 @@ Resource Managers, Board and Admins also have an **Eventbrite** menu item and an
 Home has four parts, from top to bottom.
 
 ### Your membership
+
+While your membership is **Awaiting activation**, use **Member Orientation** on Home to find orientation details if the link is available. On the **Welcome!** screen, look for the **in-person orientation** link in the opening paragraph.
 
 This summary shows:
 

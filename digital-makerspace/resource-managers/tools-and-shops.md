@@ -5,7 +5,7 @@ published: true
 date: 2026-12-26T01:10:06.000Z
 tags: portal, tools, shops, resource-managers, checkout
 editor: markdown
-dateCreated: 2026-10-16T01:33:11.499Z
+dateCreated: '2026-10-16T01:33:11.499Z'
 ---
 
 # Add and Manage Tools and Shops (and Print the Checkout Required Sign)

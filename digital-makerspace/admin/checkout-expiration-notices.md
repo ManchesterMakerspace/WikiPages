@@ -2,10 +2,13 @@
 title: Checkout expiration notices
 description: Manually sending checkout warnings and expiration notices
 published: true
-date: 2026-10-19T17:37:11.728Z
-tags: portal, checkout, admin
+date: '2026-10-19T17:37:11.728Z'
+tags:
+  - portal
+  - checkout
+  - admin
 editor: markdown
-dateCreated: 2026-10-19T17:37:11.728Z
+dateCreated: '2026-10-19T17:37:11.728Z'
 ---
 
 # Checkout expiration notices

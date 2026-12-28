@@ -1,11 +1,16 @@
 ---
 title: Paid Membership Months
-description: Reviewing and increasing the continuous paid membership count on a member profile.
+description: >-
+  Reviewing and increasing the continuous paid membership count on a member
+  profile.
 published: true
-date: 2026-11-16T22:00:00.000Z
-tags: portal, admin, membership
+date: '2026-11-16T22:00:00.000Z'
+tags:
+  - portal
+  - admin
+  - membership
 editor: markdown
-dateCreated: 2026-11-16T22:00:00.000Z
+dateCreated: '2026-11-16T22:00:00.000Z'
 ---
 
 # Paid Membership Months

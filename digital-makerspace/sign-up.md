@@ -1,11 +1,13 @@
 ---
 title: Sign Up
-description: "How to join the Makerspace: create your account, sign the agreements, choose a membership and pay, then get your orientation and key fob."
+description: >-
+  How to join the Makerspace: create your account, sign the agreements, choose a
+  membership and pay, then get your orientation and key fob.
 published: true
 date: 2026-12-26T01:06:47.000Z
 tags: portal, signup, members
 editor: markdown
-dateCreated: 2019-09-26T11:57:52.044Z
+dateCreated: '2019-09-26T11:57:52.044Z'
 ---
 
 # Join the Makerspace
@@ -59,6 +61,8 @@ If you chose **Other** in step 3, there is no payment or review step. Choosing *
 Check **Member Info**, **Selected Membership** and **Payment Method**. Use **Edit** beside the membership or payment method to change it. Read the authorization, tick **I agree** and choose **Submit Payment**. You see **Payment Successful!** and a link to **View Receipt**.
 
 ## After you sign up
+
+On the **Welcome!** screen, follow **in-person orientation** when linked. If you have paid and are waiting for activation, you can find the link again on Home. You can also read [New Member Orientation](/our-facilities/orientation).
 
 You arrive on the portal's [Home page](/digital-makerspace/members/home-and-navigation) with a **Welcome!** message. Then:
 

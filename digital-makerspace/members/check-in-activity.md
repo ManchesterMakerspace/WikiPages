@@ -1,11 +1,17 @@
 ---
 title: Check-In Activity
-description: "See when your key fob or card was used at the door, including scans that were refused, and how approvers and admins view it."
+description: >-
+  See when your key fob or card was used at the door, including scans that were
+  refused, and how approvers and admins view it.
 published: true
-date: 2026-10-23T16:00:00.000Z
-tags: portal, members, access, fob
+date: '2026-10-23T16:00:00.000Z'
+tags:
+  - portal
+  - members
+  - access
+  - fob
 editor: markdown
-dateCreated: 2026-10-23T16:00:00.000Z
+dateCreated: '2026-10-23T16:00:00.000Z'
 ---
 
 # Check-In Activity

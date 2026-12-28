@@ -1,11 +1,16 @@
 ---
 title: Audit Log
-description: "The portal keeps a record of important changes. Admins and board members can view it."
+description: >-
+  The portal keeps a record of important changes. Admins and board members can
+  view it.
 published: true
-date: 2026-10-23T12:00:00.000Z
-tags: portal, admin, board
+date: '2026-10-23T12:00:00.000Z'
+tags:
+  - portal
+  - admin
+  - board
 editor: markdown
-dateCreated: 2026-10-23T12:00:00.000Z
+dateCreated: '2026-10-23T12:00:00.000Z'
 ---
 
 # Audit Log

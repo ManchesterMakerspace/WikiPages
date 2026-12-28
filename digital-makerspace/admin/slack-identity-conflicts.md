@@ -1,11 +1,16 @@
 ---
 title: Slack Identity Conflicts
-description: "For admins: resolve cases where two Slack accounts share one member's email by choosing which stays linked."
+description: >-
+  For admins: resolve cases where two Slack accounts share one member's email by
+  choosing which stays linked.
 published: true
-date: 2026-10-29T18:00:00.000Z
-tags: portal, admin, slack
+date: '2026-10-29T18:00:00.000Z'
+tags:
+  - portal
+  - admin
+  - slack
 editor: markdown
-dateCreated: 2026-10-23T15:00:00.000Z
+dateCreated: '2026-10-23T15:00:00.000Z'
 ---
 
 # Slack Identity Conflicts

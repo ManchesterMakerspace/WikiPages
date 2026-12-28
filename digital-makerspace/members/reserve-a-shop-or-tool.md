@@ -1,11 +1,17 @@
 ---
 title: Reserve a Shop or Tool
-description: How to reserve a shop or tools in the member portal or with /reserve in Slack, what the rules are, and what happens after you reserve.
+description: >-
+  How to reserve a shop or tools in the member portal or with /reserve in Slack,
+  what the rules are, and what happens after you reserve.
 published: true
-date: 2026-10-21T20:00:00.000Z
-tags: portal, reservations, members, slack
+date: '2026-10-21T20:00:00.000Z'
+tags:
+  - portal
+  - reservations
+  - members
+  - slack
 editor: markdown
-dateCreated: 2026-10-21T20:00:00.000Z
+dateCreated: '2026-10-21T20:00:00.000Z'
 ---
 
 # Reserve a Shop or Tool

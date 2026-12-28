@@ -2,10 +2,14 @@
 title: Check Out a Member on a Tool
 description: How approvers record a tool checkout from a phone or the portal.
 published: true
-date: 2026-10-16T01:33:11.499Z
-tags: portal, checkout, approvers, resource-managers
+date: '2026-10-16T01:33:11.499Z'
+tags:
+  - portal
+  - checkout
+  - approvers
+  - resource-managers
 editor: markdown
-dateCreated: 2026-10-16T01:33:11.499Z
+dateCreated: '2026-10-16T01:33:11.499Z'
 ---
 
 # Check Out a Member on a Tool
