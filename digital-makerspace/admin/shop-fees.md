@@ -1,11 +1,17 @@
 ---
 title: Shop Fees
-description: "For admins, board members and Resource Managers: send a member a one-off charge for tools, parts or materials, and keep the fee catalog."
+description: >-
+  For admins, board members and Resource Managers: send a member a one-off
+  charge for tools, parts or materials, and keep the fee catalog.
 published: true
-date: 2026-10-23T15:00:00.000Z
-tags: portal, admin, billing, shop-fees
+date: '2026-10-23T15:00:00.000Z'
+tags:
+  - portal
+  - admin
+  - billing
+  - shop-fees
 editor: markdown
-dateCreated: 2026-10-23T15:00:00.000Z
+dateCreated: '2026-10-23T15:00:00.000Z'
 ---
 
 # Shop Fees

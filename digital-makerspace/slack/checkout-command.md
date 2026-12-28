@@ -2,10 +2,13 @@
 title: The /checkout Slack Command
 description: Request and approve tool checkouts with the /checkout Slack command.
 published: true
-date: 2026-10-16T01:33:11.499Z
-tags: slack, checkout, portal
+date: '2026-10-16T01:33:11.499Z'
+tags:
+  - slack
+  - checkout
+  - portal
 editor: markdown
-dateCreated: 2026-10-16T01:33:11.499Z
+dateCreated: '2026-10-16T01:33:11.499Z'
 ---
 
 # The /checkout Slack Command

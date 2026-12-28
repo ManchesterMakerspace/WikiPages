@@ -1,11 +1,15 @@
 ---
 title: Bounties
-description: The kinds of jobs the makerspace posts as bounties and how to find the current list.
+description: >-
+  The kinds of jobs the makerspace posts as bounties and how to find the current
+  list.
 published: true
-date: 2026-10-21T16:00:00.000Z
-tags: volunteer, bounties
+date: '2026-10-21T16:00:00.000Z'
+tags:
+  - volunteer
+  - bounties
 editor: markdown
-dateCreated: 2021-02-17T21:21:29.220Z
+dateCreated: '2021-02-17T21:21:29.220Z'
 ---
 
 # Bounties

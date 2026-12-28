@@ -1,11 +1,16 @@
 ---
 title: Payment History and Refunds
-description: Where to see what you have paid, and what to do if you think you are owed a refund.
+description: >-
+  Where to see what you have paid, and what to do if you think you are owed a
+  refund.
 published: true
-date: 2026-10-21T16:00:00.000Z
-tags: payments, refunds, members
+date: '2026-10-21T16:00:00.000Z'
+tags:
+  - payments
+  - refunds
+  - members
 editor: markdown
-dateCreated: 2019-09-26T12:09:19.400Z
+dateCreated: '2019-09-26T12:09:19.400Z'
 ---
 
 # Payment History and Refunds

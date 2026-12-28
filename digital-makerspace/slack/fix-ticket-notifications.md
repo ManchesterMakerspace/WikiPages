@@ -2,10 +2,13 @@
 title: Fix Ticket Notifications in Slack
 description: Opening a repair ticket from a Slack direct message.
 published: true
-date: 2026-10-27T12:00:00.000Z
-tags: portal, slack, repairs
+date: '2026-10-27T12:00:00.000Z'
+tags:
+  - portal
+  - slack
+  - repairs
 editor: markdown
-dateCreated: 2026-10-27T12:00:00.000Z
+dateCreated: '2026-10-27T12:00:00.000Z'
 ---
 
 # Fix Ticket Notifications in Slack

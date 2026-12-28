@@ -1,11 +1,16 @@
 ---
 title: Troubleshooting
-description: Why didn't that work? Quick answers for members about logging in, payments, key fobs, invitations, checkouts and rentals.
+description: >-
+  Why didn't that work? Quick answers for members about logging in, payments,
+  key fobs, invitations, checkouts and rentals.
 published: true
-date: 2026-11-22T00:00:00.000Z
-tags: troubleshooting, members, help
+date: '2026-11-22T00:00:00.000Z'
+tags:
+  - troubleshooting
+  - members
+  - help
 editor: markdown
-dateCreated: 2020-01-22T13:33:00.704Z
+dateCreated: '2020-01-22T13:33:00.704Z'
 ---
 
 # Troubleshooting
@@ -52,6 +57,12 @@ revoked, deadline-expired or missing-expiration account must have its appropriat
 eligibility/expiration restored first; that does not automatically recover the
 old paid streak. **Increase paid membership months** is Admin only. See
 [Paid Membership Months](/digital-makerspace/admin/paid-membership-months).
+
+## Member Orientation
+
+If the link is missing, check [New Member Orientation](/our-facilities/orientation). The portal shows the link at signup when configured. On later visits, Home shows it only while your membership awaits activation.
+
+Admins who cannot save the address in **Portal Settings → Templates** should enter the complete HTTP or HTTPS address without a username, password or spaces. Clearing the field restores the environment default.
 
 ## Signing in
 

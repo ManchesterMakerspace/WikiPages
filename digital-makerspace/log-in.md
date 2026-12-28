@@ -1,11 +1,16 @@
 ---
 title: Log In
-description: How to sign in to the member portal, reset a forgotten password, and add a second step for extra security.
+description: >-
+  How to sign in to the member portal, reset a forgotten password, and add a
+  second step for extra security.
 published: true
-date: 2026-10-21T17:00:00.000Z
-tags: portal, login, members
+date: '2026-10-21T17:00:00.000Z'
+tags:
+  - portal
+  - login
+  - members
 editor: markdown
-dateCreated: 2019-09-26T11:59:23.149Z
+dateCreated: '2019-09-26T11:59:23.149Z'
 ---
 
 # Log In

@@ -1,11 +1,17 @@
 ---
 title: Rental Management
-description: How admins, board members and resource managers manage rentals, rental requests, rental spots and rental types, and print rental labels.
+description: >-
+  How admins, board members and resource managers manage rentals, rental
+  requests, rental spots and rental types, and print rental labels.
 published: true
-date: 2026-10-20T12:00:00.000Z
-tags: portal, rentals, admin, board
+date: '2026-10-20T12:00:00.000Z'
+tags:
+  - portal
+  - rentals
+  - admin
+  - board
 editor: markdown
-dateCreated: 2019-09-26T12:03:03.898Z
+dateCreated: '2019-09-26T12:03:03.898Z'
 ---
 
 # Rental Management

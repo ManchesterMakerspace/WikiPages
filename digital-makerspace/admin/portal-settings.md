@@ -1,11 +1,17 @@
 ---
 title: Portal Settings
-description: "For admins: what each tab of Portal Settings controls, including Slack channels, volunteer settings, scheduled jobs, two-factor enforcement and document templates."
+description: >-
+  For admins: what each tab of Portal Settings controls, including Slack
+  channels, volunteer settings, scheduled jobs, two-factor enforcement and
+  document templates.
 published: true
-date: 2026-10-23T12:00:00.000Z
-tags: portal, admin, settings
+date: '2026-10-23T12:00:00.000Z'
+tags:
+  - portal
+  - admin
+  - settings
 editor: markdown
-dateCreated: 2026-10-23T12:00:00.000Z
+dateCreated: '2026-10-23T12:00:00.000Z'
 ---
 
 # Portal Settings
@@ -68,6 +74,10 @@ Below that, each background job shows what it does, when it last ran and whether
 - **Lock Out New Signups:** sends new visitors to a maintenance page instead of the sign-up form and rejects new registrations. Members who are already part-way through signing up are not affected. Turn it off again when you are done.
 
 ## Templates
+
+**Member Orientation** sets the destination for the signup message, Home while members await activation, and the built-in orientation messages. Select **Edit Member Orientation**, enter a shareable HTTP or HTTPS address without credentials, then select **Save Member Orientation**. Clear the field and save to restore the environment default. If the field shows **not set**, members see the original wording without a link.
+
+For a custom welcome email, registration email, finish-joining reminder or member review orientation Slack message, insert `{{member_orientation_link}}` as plain text in the Google document. For example, write “Please complete {{member_orientation_link}} before your visit.” Save the document and select **Refresh**. The placeholder displays **Member Orientation** as a link when configured and as text otherwise. Documents without the placeholder stay unchanged.
 
 Documents such as agreements are kept as Google documents and cached by the portal. Each template shows its status: **Cached**, **Not cached**, **Empty document**, **Using embedded template**, **Permission denied** or **Invalid template**.
 

@@ -1,11 +1,16 @@
 ---
 title: Making Payments
-description: How to pay dues and invoices in the member portal, and how recurring subscription payments work.
+description: >-
+  How to pay dues and invoices in the member portal, and how recurring
+  subscription payments work.
 published: true
-date: 2026-10-21T19:00:00.000Z
-tags: portal, payments, members
+date: '2026-10-21T19:00:00.000Z'
+tags:
+  - portal
+  - payments
+  - members
 editor: markdown
-dateCreated: 2020-01-22T14:06:34.116Z
+dateCreated: '2020-01-22T14:06:34.116Z'
 ---
 
 # Making Payments

@@ -1,11 +1,17 @@
 ---
 title: Managing Volunteer Tasks
-description: "For admins, board members and Resource Managers: create bounty tasks and events, review and award volunteer points, and fix mistakes."
+description: >-
+  For admins, board members and Resource Managers: create bounty tasks and
+  events, review and award volunteer points, and fix mistakes.
 published: true
-date: 2026-10-22T16:00:00.000Z
-tags: volunteer, admin, bounties, events
+date: '2026-10-22T16:00:00.000Z'
+tags:
+  - volunteer
+  - admin
+  - bounties
+  - events
 editor: markdown
-dateCreated: 2020-02-03T21:59:33.128Z
+dateCreated: '2020-02-03T21:59:33.128Z'
 ---
 
 # Managing Volunteer Tasks

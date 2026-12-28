@@ -1,11 +1,17 @@
 ---
 title: Revoke a Checkout and Review the Checkout Roster
-description: Review the checkout roster, revoke a checkout, and reinstate one (admins and board).
+description: >-
+  Review the checkout roster, revoke a checkout, and reinstate one (admins and
+  board).
 published: true
-date: 2026-10-16T01:33:11.499Z
-tags: portal, checkout, approvers, resource-managers
+date: '2026-10-16T01:33:11.499Z'
+tags:
+  - portal
+  - checkout
+  - approvers
+  - resource-managers
 editor: markdown
-dateCreated: 2026-10-16T01:33:11.499Z
+dateCreated: '2026-10-16T01:33:11.499Z'
 ---
 
 # Revoke a Checkout and Review the Checkout Roster
