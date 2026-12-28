@@ -1,11 +1,16 @@
 ---
 title: Reservation Checkout Expiration in Slack
-description: How /reserve handles a required checkout that expires before your reservation ends.
+description: >-
+  How /reserve handles a required checkout that expires before your reservation
+  ends.
 published: true
-date: 2026-10-27T12:00:00.000Z
-tags: portal, slack, reservations
+date: '2026-10-27T12:00:00.000Z'
+tags:
+  - portal
+  - slack
+  - reservations
 editor: markdown
-dateCreated: 2026-10-27T12:00:00.000Z
+dateCreated: '2026-10-27T12:00:00.000Z'
 ---
 
 # Reservation Checkout Expiration in Slack

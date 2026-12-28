@@ -2,10 +2,12 @@
 title: Event announcements
 description: Eventbrite announcements, reminders and ticket totals in Slack.
 published: true
-date: 2026-11-16T00:00:00.000Z
-tags: slack, eventbrite
+date: '2026-11-16T00:00:00.000Z'
+tags:
+  - slack
+  - eventbrite
 editor: markdown
-dateCreated: 2026-11-15T00:00:00.000Z
+dateCreated: '2026-11-15T00:00:00.000Z'
 ---
 
 # Event announcements

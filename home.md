@@ -2,10 +2,10 @@
 title: Manchester Makerspace Wiki
 description: Helpful documentation for Manchester Makerspace members
 published: true
-date: 2026-11-14T14:58:51.100Z
-tags: 
+date: '2026-11-14T14:58:51.100Z'
+tags: []
 editor: markdown
-dateCreated: 2026-10-21T02:58:48.613Z
+dateCreated: '2026-10-21T02:58:48.613Z'
 ---
 
 # Welcome to Manchester Makerspace
@@ -16,7 +16,7 @@ Manchester Makerspace is a member-run workshop. Members have 24/7 access with th
 
 ## Need help?
 
-- **Ask the board:** post in #discuss-talk-to-the-board on Slack, or stop in at an open house. See the [FAQ](/FAQ).
+- **Ask the board:** post in #discuss-talk-to-the-board on Slack, or stop in at an open house. See the [FAQ](/faq).
 - **A shop question:** post in that shop's Slack channel and @mention the Resource Manager, rather than sending a direct message. Volunteers have day jobs, so a public question often gets the fastest answer.
 - **Is Slack down?** [Slack status](https://slack-status.com/). **Forgot your Slack password?** [Reset it here](https://slack.com/help/articles/201909068-Reset-your-password).
 

@@ -1,11 +1,16 @@
 ---
 title: Sign Up
-description: "How to join the Makerspace: create your account, sign the agreements, choose a membership and pay, then get your orientation and key fob."
+description: >-
+  How to join the Makerspace: create your account, sign the agreements, choose a
+  membership and pay, then get your orientation and key fob.
 published: true
-date: 2026-10-29T18:00:00.000Z
-tags: portal, signup, members
+date: '2026-10-29T18:00:00.000Z'
+tags:
+  - portal
+  - signup
+  - members
 editor: markdown
-dateCreated: 2019-09-26T11:57:52.044Z
+dateCreated: '2019-09-26T11:57:52.044Z'
 ---
 
 # Join the Makerspace

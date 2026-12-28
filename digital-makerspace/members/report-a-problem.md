@@ -1,11 +1,18 @@
 ---
 title: Report a Problem (Fix Tickets)
-description: How to report something broken, damaged, missing or worth donating, follow what happens to your report, and use /fix in Slack.
+description: >-
+  How to report something broken, damaged, missing or worth donating, follow
+  what happens to your report, and use /fix in Slack.
 published: true
-date: 2026-10-21T21:00:00.000Z
-tags: portal, fix-tickets, repairs, members, slack
+date: '2026-10-21T21:00:00.000Z'
+tags:
+  - portal
+  - fix-tickets
+  - repairs
+  - members
+  - slack
 editor: markdown
-dateCreated: 2026-10-21T21:00:00.000Z
+dateCreated: '2026-10-21T21:00:00.000Z'
 ---
 
 # Report a Problem (Fix Tickets)

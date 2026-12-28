@@ -2,10 +2,16 @@
 title: Tool Groups and Checkout Approvers
 description: How checkout approvers and tool groups work, and how to set them up.
 published: true
-date: 2026-10-16T01:33:11.499Z
-tags: portal, tools, groups, approvers, resource-managers, checkout
+date: '2026-10-16T01:33:11.499Z'
+tags:
+  - portal
+  - tools
+  - groups
+  - approvers
+  - resource-managers
+  - checkout
 editor: markdown
-dateCreated: 2026-10-16T01:33:11.499Z
+dateCreated: '2026-10-16T01:33:11.499Z'
 ---
 
 # Tool Groups and Checkout Approvers

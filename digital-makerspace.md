@@ -2,10 +2,12 @@
 title: Digital Makerspace
 description: How-to articles for the Makerspace member portal, organized by who you are.
 published: true
-date: 2026-10-21T16:00:00.000Z
-tags: portal, index
+date: '2026-10-21T16:00:00.000Z'
+tags:
+  - portal
+  - index
 editor: markdown
-dateCreated: 2019-09-26T12:24:20.193Z
+dateCreated: '2019-09-26T12:24:20.193Z'
 ---
 
 # The Member Portal
@@ -16,7 +18,7 @@ How-to articles for the member portal at members.manchestermakerspace.org, organ
 
 - [Sign Up](/digital-makerspace/sign-up)
 - [Log In](/digital-makerspace/log-in)
-- [FAQ](/FAQ)
+- [FAQ](/faq)
 
 ## For members
 

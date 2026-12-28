@@ -1,11 +1,17 @@
 ---
 title: Portal Settings
-description: "For admins: what each tab of Portal Settings controls, including Slack channels, volunteer settings, scheduled jobs, two-factor enforcement and document templates."
+description: >-
+  For admins: what each tab of Portal Settings controls, including Slack
+  channels, volunteer settings, scheduled jobs, two-factor enforcement and
+  document templates.
 published: true
-date: 2026-10-23T12:00:00.000Z
-tags: portal, admin, settings
+date: '2026-10-23T12:00:00.000Z'
+tags:
+  - portal
+  - admin
+  - settings
 editor: markdown
-dateCreated: 2026-10-23T12:00:00.000Z
+dateCreated: '2026-10-23T12:00:00.000Z'
 ---
 
 # Portal Settings

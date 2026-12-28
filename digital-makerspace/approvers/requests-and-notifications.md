@@ -1,11 +1,18 @@
 ---
 title: Checkout Requests, Reminders and Notifications
-description: Where checkout requests appear, how to decline one, and the Slack reminders and summaries approvers receive.
+description: >-
+  Where checkout requests appear, how to decline one, and the Slack reminders
+  and summaries approvers receive.
 published: true
-date: 2026-10-16T01:33:11.499Z
-tags: portal, checkout, approvers, notifications, slack
+date: '2026-10-16T01:33:11.499Z'
+tags:
+  - portal
+  - checkout
+  - approvers
+  - notifications
+  - slack
 editor: markdown
-dateCreated: 2026-10-16T01:33:11.499Z
+dateCreated: '2026-10-16T01:33:11.499Z'
 ---
 
 # Checkout Requests, Reminders and Notifications

@@ -1,11 +1,11 @@
 ---
 title: MX Linux Customization
-description: 
+description: ''
 published: true
-date: 2022-05-03T16:06:11.531Z
-tags: 
-editor: undefined
-dateCreated: 2022-05-03T16:02:49.334Z
+date: '2022-05-03T16:06:11.531Z'
+tags: []
+editor: markdown
+dateCreated: '2022-05-03T16:02:49.334Z'
 ---
 
 # Standard Linux Install

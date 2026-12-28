@@ -2,10 +2,15 @@
 title: Add and Manage Tools and Shops (and Print the Checkout Required Sign)
 description: Add and manage tools and shops, and print the Checkout Required sign.
 published: true
-date: 2026-10-16T01:33:11.499Z
-tags: portal, tools, shops, resource-managers, checkout
+date: '2026-10-16T01:33:11.499Z'
+tags:
+  - portal
+  - tools
+  - shops
+  - resource-managers
+  - checkout
 editor: markdown
-dateCreated: 2026-10-16T01:33:11.499Z
+dateCreated: '2026-10-16T01:33:11.499Z'
 ---
 
 # Add and Manage Tools and Shops (and Print the Checkout Required Sign)

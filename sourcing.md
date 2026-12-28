@@ -1,11 +1,11 @@
 ---
 title: Where To Get Things, And Things We Like
-description: 
+description: ''
 published: true
-date: 2026-04-13T16:51:21.151Z
-tags: 
-editor: undefined
-dateCreated: 2021-02-16T19:46:59.828Z
+date: '2026-04-13T16:51:21.151Z'
+tags: []
+editor: markdown
+dateCreated: '2021-02-16T19:46:59.828Z'
 ---
 
 # Where to Get X

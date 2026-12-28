@@ -1,11 +1,17 @@
 ---
 title: Manage Membership
-description: How to start, change, cancel or pay for your membership, and how to change or remove a payment method.
+description: >-
+  How to start, change, cancel or pay for your membership, and how to change or
+  remove a payment method.
 published: true
-date: 2026-10-21T19:00:00.000Z
-tags: portal, membership, members, subscriptions
+date: '2026-10-21T19:00:00.000Z'
+tags:
+  - portal
+  - membership
+  - members
+  - subscriptions
 editor: markdown
-dateCreated: 2019-09-26T12:00:00.000Z
+dateCreated: '2019-09-26T12:00:00.000Z'
 ---
 
 # Manage Membership

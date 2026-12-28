@@ -1,11 +1,15 @@
 ---
 title: WelcomePi updates
-description: Configure the entrance display, prepare information cards and manage automatic updates.
+description: >-
+  Configure the entrance display, prepare information cards and manage automatic
+  updates.
 published: true
-date: 2026-11-24T00:00:00.000Z
-tags: admin, kiosk
+date: '2026-11-24T00:00:00.000Z'
+tags:
+  - admin
+  - kiosk
 editor: markdown
-dateCreated: 2026-11-23T00:00:00.000Z
+dateCreated: '2026-11-23T00:00:00.000Z'
 ---
 
 # WelcomePi updates

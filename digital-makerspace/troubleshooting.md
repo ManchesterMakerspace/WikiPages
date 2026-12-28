@@ -1,11 +1,16 @@
 ---
 title: Troubleshooting
-description: Why didn't that work? Quick answers for members about logging in, payments, key fobs, invitations, checkouts and rentals.
+description: >-
+  Why didn't that work? Quick answers for members about logging in, payments,
+  key fobs, invitations, checkouts and rentals.
 published: true
-date: 2026-11-22T00:00:00.000Z
-tags: troubleshooting, members, help
+date: '2026-11-22T00:00:00.000Z'
+tags:
+  - troubleshooting
+  - members
+  - help
 editor: markdown
-dateCreated: 2020-01-22T13:33:00.704Z
+dateCreated: '2020-01-22T13:33:00.704Z'
 ---
 
 # Troubleshooting
