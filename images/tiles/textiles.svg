@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="33.336mm" height="33.336mm" viewBox="0 0 100 100" role="img" aria-labelledby="title">
+  <title id="title">Textiles (Ti)</title>
+  <g>
+    <g id="g81">
+      <rect x="2.5" y="2.5" width="95" height="95" rx="6" fill="#ffffff" stroke="#000000" stroke-width="2.8" id="rect74"/>
+      <text x="9" y="13" font-size="8px" font-weight="700" text-anchor="start" font-family="Arial, Helvetica, sans-serif" id="text74" style="fill:#ff0000">22</text>
+      <text x="50" y="91" font-size="11.3px" font-weight="700" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" id="text80" style="fill:#ff0000" transform="translate(7.8093749e-6)">Textiles</text>
+      <text x="53" y="42" font-size="43px" font-weight="900" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" id="text75" style="fill:#ec8f00">Ti</text>
+      <g style="fill:#0000ff" id="g90" transform="matrix(0.05273016,0,0,0.05273016,38.820247,48.790292)">
+        <g id="g2" style="fill:#0000ff">
+	<g id="g1" style="fill:#0000ff">
+		<path d="m 495.304,172.522 h -27.826 c -36.824,0 -66.783,29.959 -66.783,66.783 v 66.783 c 0,18.412 -14.979,33.391 -33.391,33.391 h -33.391 v -233.74 h 16.696 c 27.618,0 50.087,-22.469 50.087,-50.087 V 16.696 C 400.696,7.475 393.22,0 384,0 H 16.696 C 7.475,0 0,7.475 0,16.696 v 38.956 c 0,27.618 22.469,50.087 50.087,50.087 H 66.783 V 406.261 H 50.087 C 22.469,406.261 0,428.73 0,456.348 v 38.956 C 0,504.525 7.475,512 16.696,512 H 384 c 9.22,0 16.696,-7.475 16.696,-16.696 v -38.956 c 0,-27.618 -22.469,-50.087 -50.087,-50.087 H 333.913 V 372.87 h 33.391 c 36.824,0 66.783,-29.959 66.783,-66.783 v -66.783 c 0,-18.412 14.979,-33.391 33.391,-33.391 h 27.826 c 9.22,0 16.696,-7.475 16.696,-16.696 0,-9.221 -7.475,-16.695 -16.696,-16.695 z M 300.522,406.261 H 100.174 V 372.87 h 200.348 z m 0,-66.783 H 100.174 v -33.391 h 200.348 z m 0,-66.782 H 100.174 v -33.391 h 200.348 z m 0,-66.783 H 100.174 v -33.391 h 200.348 z m 0,-66.783 H 100.174 v -33.391 h 200.348 z" id="path1-4" style="fill:#0000ff"/>
+	</g>
+</g>
+      </g>
+    </g>
+  </g>
+</svg>
