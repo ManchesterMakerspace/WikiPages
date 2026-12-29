@@ -2,13 +2,13 @@
 title: automotive
 description: ''
 published: true
-date: '2026-12-29T05:16:25.830Z'
+date: '2026-12-29T05:18:03.111Z'
 tags: []
 editor: markdown
 dateCreated: '2019-11-10T18:24:33.242Z'
 ---
 
-![autobay.svg](/images/tiles/autobay.svg)<!--
+<!--
 title: Automotive
 description: Check out and reserve the auto bay, find the hoists and plan a longer repair.
 published: true
@@ -17,7 +17,7 @@ tags:
 editor: ckeditor
 dateCreated: 2019-11-10T18:24:33.242Z
 -->
-
+![autobay.svg](/images/tiles/autobay.svg)
 <h1>Automotive Shop</h1>
 <p>Use the bay for vehicle repairs or bring a bicycle to work on the stand.</p>
 <h2>Before you start</h2>
