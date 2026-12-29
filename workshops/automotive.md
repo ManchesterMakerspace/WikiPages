@@ -2,7 +2,7 @@
 title: automotive
 description: ''
 published: true
-date: '2026-12-29T05:18:03.111Z'
+date: '2026-12-29T05:18:43.975Z'
 tags: []
 editor: markdown
 dateCreated: '2019-11-10T18:24:33.242Z'
@@ -18,8 +18,8 @@ editor: ckeditor
 dateCreated: 2019-11-10T18:24:33.242Z
 -->
 ![autobay.svg](/images/tiles/autobay.svg)
-<h1>Automotive Shop</h1>
-<p>Use the bay for vehicle repairs or bring a bicycle to work on the stand.</p>
+<h1>Automotive Bay</h1>
+<p>Use the bay for vehicle repairs or bring a bicycle or motorcycle to work on the stand.</p>
 <h2>Before you start</h2>
 <p><strong>You need a checkout for the bay and all its tools.</strong> <a href="/digital-makerspace/members/request-a-checkout">Request a checkout</a> or ask in the shop channel or at an open house. The checkout is free. Then <a href="/digital-makerspace/members/reserve-a-shop-or-tool">reserve the bay in advance</a> in the portal or use <strong>/reserve</strong> in the shop’s Slack channel.</p>
 <p><strong>Plan for up to eight hours in any 24-hour period.</strong> For longer or multi-day projects, <a href="/rentals">arrange extended use</a> with the Resource Manager or board in advance. A fee applies.</p>
