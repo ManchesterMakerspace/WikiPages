@@ -30,10 +30,16 @@ Deployment operators can give the portal a background tint by setting `BGCOLOR` 
   - **Members Relations Channel:** membership and volunteer approval alerts, and payment announcements. The default is `members_relations`.
   - **Logs Channel:** system logs and alerts about Slack users who are not linked to a member. If a checkout announcement fails with `channel_not_found`, look here for `[SlackChannelNotFound]`. The alert shows the channel name or ID the portal tried. For a failed `chat.update`, check the tool's announcement channel or its shop's Slack channel and confirm the bot has access.
   - **New Members Channel:** welcome messages for new Slack members.
-  - **Fix Tickets Channel:** where new and updated repair tickets are announced. Saving it blank turns announcements off.
+  - **Fix Tickets Channel** receives repair announcements, full notes and photos. Review the channel membership first. Even people who cannot open a private ticket can see its thread. Saving a blank value stops announcements, photo imports from replies and invitations for forwards. Photos submitted through forms remain available to ticket readers.
   - **Volunteer Pending Channel:** notified when a volunteer task is waiting for review.
 - **Slack Channel Cache:** shows how many public channels are cached and when the cache last updated. **Clear and Rebuild Cache** refreshes it. Use it if a new channel is not being found.
 - **Slack User Sync:** **Enable Scheduled Sync** and **Enable Scheduled Profile Sync** are switches. **Run Now** matches the Slack workspace's users to members by email, which is useful after onboarding a batch of new members. **Resolve Slack Conflicts** opens the screen for members whose Slack account does not match. See [Slack Identity Conflicts](/digital-makerspace/admin/slack-identity-conflicts).
+
+### Fix ticket photos and invitations
+
+Invite the bot to **Fix Tickets Channel**. Before enabling it, have the Slack administrator check the app's file and channel history permissions and the `message.channels`, `message.groups` and `file_deleted` event subscriptions. Test a report and a direct photo reply with sample data.
+
+For [forwarded reports](/digital-makerspace/slack/fix-ticket-photos-and-forwards), the bot must recognize **Fix Tickets Channel** and **RM Channel** as two different Slack channels. Check both settings if invitations are missing. Two names for the same channel still count as one. This restriction applies only to invitations. Forward one message as a new channel post to test that only its author receives the private invitation.
 
 ## Volunteer
 

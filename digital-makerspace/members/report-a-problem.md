@@ -15,26 +15,29 @@ If something in the makerspace is broken, damaged or missing, or you want to off
 ## Report a problem in the portal
 
 1. Sign in and choose **Fix Tickets** from the portal menu.
-2. Choose **Report a Problem**.
+2. Choose **Report a problem**.
 3. Fill in the form:
 
 | Field | What to enter |
 | --- | --- |
 | **Title** (required) | A short name for the problem. Use letters, numbers, spaces and . , _ ( ) / - only. |
 | **Description** (required) | What is wrong, and anything that helps someone find or fix it. |
+| **Choose photos** (optional) | Add up to three still JPEG or PNG images, each at most 10 MiB and 25 megapixels. Check the previews. Use the numbered button, such as **Remove photo 1**, to leave out a picture. You still need a description. |
 | **Issue type** | **Damaged**, **Broken**, **Missing**, **Donation offer** or **Other**. |
 | **Show my identity** | Leave unticked to stay private. See below. |
 | **Shop** and **Tool** (optional) | Where the problem is. If the tool is not in the list, type its name in **Uncatalogued tool name**. |
 | **Priority** | 1 is the highest, 10 the lowest. You cannot change it later. Tickets already at that priority move down one, and anything past 10 becomes unprioritized. |
 | **I broke it** | Tick it if you caused the damage. |
 | **I can fix it!** | Tick it if you are willing to fix it yourself. |
-| **Public (read-only)** | Tick it to let current members read the whole ticket and its notes. |
+| **Public (read-only)** | Tick it to let current members read the whole ticket, including notes, photos, captions and file links. |
 
-4. Choose **Submit Report**. You see **Report submitted.** and your ticket appears in the list.
+4. Choose **Submit report**. You see **Report submitted.** and your ticket appears in the list. If an upload failed, use **Add note** on that ticket to resubmit just the pictures listed in the warning.
 
 ![The Report a problem form](/images/fix-tickets/member-report-form.png){width=450px}
 
-**Your privacy.** Your name is hidden from other members and staff. Only an admin can see who reported a ticket, and only after an acknowledgment that the access is recorded. Anything you write may still identify you, so be careful what you put in the text. For a **Donation offer** your name is shown by default so we can thank you. Untick **Show my identity** if you prefer to stay private.
+**Your privacy.** Leave **Show my identity** unticked to hide your name as the reporter. A **Donation offer** starts with it ticked. Only an admin can reveal a hidden reporter, and that access is recorded.
+
+**Check the picture before sending it.** The portal removes image metadata, but a face, a name tag or text can still identify you. Crop out anything private. If the central Slack channel is enabled, the bot posts full notes and photos in the ticket thread. People in that channel may see them even on a private ticket they cannot open. Ticket photos stay out of public tool galleries.
 
 **Limit.** The page shows how many open reports you have, for example "1 open reports · Limit 10". When you reach the limit, wait for one to be closed before you report another.
 
@@ -44,7 +47,7 @@ Your tickets are in the **Fix tickets** list. The columns are the ticket, its pr
 
 ![The ticket list](/images/fix-tickets/member-list.png){width=700px}
 
-Open a ticket to see its details and history.
+Open a ticket to see report photos below the description and later photos with the corresponding update in **History and notes**. Select a thumbnail to enlarge it. Choose **Close** or press Escape to return.
 
 ![A ticket](/images/fix-tickets/member-ticket.png){width=700px}
 
@@ -59,17 +62,28 @@ Open a ticket to see its details and history.
 | **Unverified**, **Confirmed**, **Could not confirm** | Whether someone has checked the problem is real. |
 | **Private** or **Public** | Whether other members can read it. |
 
-On your own ticket you can choose **Add Note** to add information or answer a question (at least two characters), or **Withdraw** to take it back. If Slack is linked to your account you also get a message when something changes. See [Fix Ticket Notifications in Slack](/digital-makerspace/slack/fix-ticket-notifications).
+On your own open ticket you can choose **Withdraw** to take it back. If Slack is linked to your account you also get updates. See [Fix Ticket Notifications in Slack](/digital-makerspace/slack/fix-ticket-notifications).
+
+### Add a photo or note
+
+1. Open the ticket and choose **Add note**. To find a completed repair, include **Resolved** in **Statuses (clear for all)**.
+2. Write a note, use **Choose photos**, or do both. A photo alone is enough here. If you write a note, use at least two non-space characters and at most 10,000 characters.
+3. If you both reported the problem and took the assignment, choose **Respond as** even for a photo alone. **Reporter** follows your original privacy choice. **Assignee** shows your name.
+4. Choose **Confirm**. You can add three more photos with each new note, even after resolution. The ticket stays resolved.
+
+If you have read-only access, you can still [contribute a photo in Slack](/digital-makerspace/slack/fix-ticket-photos-and-forwards) with an active, linked membership. A direct thread reply shows your name.
 
 ## Use Slack
 
-Type these in any Slack channel. The answers are private to you.
+Type these in any Slack channel. The commands open private views. The bot shares submitted notes and photos in the central ticket thread when enabled.
 
 - **/fix new** opens the report form. **Shop (optional)** is a dropdown of every shop that is not hidden, in alphabetical order, with **No Shop Selected** first. In a shop's own channel that shop is already selected; anywhere else, **No Shop Selected** is. You can change it, including choosing no shop. Picking a tool from the list still uses that tool's shop.
 - **/fix mine** lists your reports.
 - **/fix public** lists public tickets.
 - **/fix 2** opens ticket number 2.
 - **/fix-tickets show** lists the tickets you can see. In a shop's channel it shows only that shop's tickets.
+
+See [Fix Ticket Photos and Forwards in Slack](/digital-makerspace/slack/fix-ticket-photos-and-forwards) to attach photos in the form, reply in a thread or review a forwarded message.
 
 ## Fixing something yourself
 
@@ -84,6 +98,6 @@ If you want to help, look at the volunteer bounties. Staff can turn a ticket int
 | You cannot choose a shop or tool | The Slack report form lists every shop that is not hidden, without a search. If the Shop list says "Nothing could be found", close the form and type **/fix new** again. If your shop is hidden or none applies, leave **No Shop Selected** and say where the problem is in **Description**. Some tools are hidden from members too. |
 | Nobody has answered | Add a note, or ask in the shop's Slack channel. |
 
-More help: [Troubleshooting](/digital-makerspace/troubleshooting).
+For missing photos, file links or invitations, see [Troubleshooting](/digital-makerspace/troubleshooting#fix-tickets).
 
 *Last reviewed: October 2026*
