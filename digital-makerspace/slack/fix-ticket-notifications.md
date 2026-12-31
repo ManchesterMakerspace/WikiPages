@@ -16,6 +16,16 @@ The message also has an **Open ticket in Slack** button. It opens the ticket's p
 
 Messages sent before this was added keep their original format, without the link.
 
+## Open Tickets
+
+When **Fix Tickets Channel** is separate from **RM Channel**, open the **Open Tickets** tab in the ticket channel. Select a ticket title to open its portal page. The usual ticket permissions apply.
+
+The first line shows the title, shop, tool, status and when the ticket was created and last updated. Times are Eastern. The next line shows the category and description. New and reopened tickets appear at the top. Edits update the same entry. Resolved, rejected and withdrawn tickets leave the list.
+
+Everyone in the channel can see the descriptions, including those on private tickets. The canvas omits submitter names. Avoid names and other identifying details in your text if you want to stay anonymous.
+
+A shared channel gets one post or thread reply for updates that would otherwise go to both channels. It has no separate Open Tickets feed.
+
 ## Photos and invitations
 
 - If someone adds a photo directly in the ticket thread, the update names the contributor without giving their role. A name on a photo does not tell you who filed the report.

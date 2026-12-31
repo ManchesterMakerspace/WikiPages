@@ -14,6 +14,8 @@ If something in the makerspace is broken, damaged or missing, or you want to off
 
 ## Report a problem in the portal
 
+Keep identifying details out of the title and description if you want to remain anonymous. The **Open Tickets** canvas in Slack can show both to everyone in the ticket channel, even for a private report. It leaves out submitter details.
+
 1. Sign in and choose **Fix Tickets** from the portal menu.
 2. Choose **Report a problem**.
 3. Fill in the form:
@@ -48,6 +50,8 @@ Your tickets are in the **Fix tickets** list. The columns are the ticket, its pr
 ![The ticket list](/images/fix-tickets/member-list.png){width=700px}
 
 Open a ticket to see report photos below the description and later photos with the corresponding update in **History and notes**. Select a thumbnail to enlarge it. Choose **Close** or press Escape to return.
+
+If a photo fails to upload, check the photo number and the reason shown to you. Other readers may see a failed photo without the reason. After the ticket saves, use **Add note** to send just the failed pictures again.
 
 ![A ticket](/images/fix-tickets/member-ticket.png){width=700px}
 

@@ -70,6 +70,12 @@ Reporters are anonymous unless they chose **Show my identity**. Admins can use *
 
 Anyone with an active, unexpired membership linked to Slack can contribute a photo in the ticket thread. History and notifications credit that person by name without identifying their role. Contributing grants no access to read or manage the ticket. See [Fix Ticket Photos and Forwards in Slack](/digital-makerspace/slack/fix-ticket-photos-and-forwards).
 
+## Open Tickets in Slack
+
+If your makerspace uses a separate **Fix Tickets Channel**, open its **Open Tickets** tab to review active reports across all shops. Select a title to open the ticket in the portal. Change the ticket there or in Slack. The bot updates the list automatically and replaces manual canvas edits during a full rebuild.
+
+The list leaves out submitter details, but everyone in the channel can read descriptions of private tickets. Keep identifying details out of titles and descriptions. When the ticket and RM channels are the same, look for one central post or thread reply.
+
 ## Settings (admins)
 
 - **Open ticket limit per reporter** and the **maximum bounty points** (default 2) are set in **Portal Settings**.

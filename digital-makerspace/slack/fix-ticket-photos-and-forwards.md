@@ -26,6 +26,8 @@ Choose **View attachments in the portal** in the private ticket view to open the
 
 ## Reply in the ticket thread
 
+If Slack cannot save a photo, check your private messages for the photo number and cause. For example, a missing original needs a fresh upload. If the bot lacks access to the channel, contact an admin. You can also check your own failed uploads in the private ticket view if you have ticket access.
+
 With an active, unexpired membership linked to Slack, you can help even when you cannot open the ticket. In the central tickets channel, reply to the bot's ticket announcement with a photo. Put a caption in the same reply if you like. For example, attach a picture of a replacement belt with “Fitted and tested.”
 
 - Up to three photos share one caption in the ticket history. Send any extras in a new reply. A text-only reply stays in Slack. For a written ticket note, use **Add note** if you have access.

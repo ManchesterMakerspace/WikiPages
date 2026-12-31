@@ -226,9 +226,24 @@ If an email to you could not be delivered, for example because the address has a
 
 ## Fix tickets
 
+### The Open Tickets tab is missing or out of date
+
+Check **Fix Tickets Channel** and **RM Channel** with an admin. The bot maintains the tab only when the two settings point to different Slack channels. A shared channel gets one announcement. A blank ticket channel turns off updates.
+
+If the channels differ, ask an admin to confirm the bot can find both channels and read and edit canvases in the ticket channel. Under **Jobs**, choose **Run Now** for **Reservation Canvas Rebuild** and check its status. Resolved, rejected and withdrawn tickets are intentionally absent. Seeing a title on the canvas does not grant access to a private ticket.
+
+### Slack will not open a ticket form or list
+
+Read the private reply from `/fix-tickets` or `/fix`. The shop channel only selects a shop for you.
+
+- If Slack did not identify your workspace or account, run the command again in the makerspace workspace. If the portal cannot verify the workspace, contact an admin.
+- If your Slack account has no linked member, ask an admin to check the link. Contact an admin about an inactive, suspended or revoked membership.
+- If `/fix-tickets mine` opens but `/fix-tickets new` fails, check your membership status and expiration date in the portal. Renew an expired membership or ask an admin about a missing date. If you reached the ticket limit, close or withdraw a report that no longer needs work.
+
 ### A photo failed or the form will not submit
 
 - **Skipped selection** means you should check the numbered files. Use up to three still JPEG or PNG images, each at most 10 MiB and 25 megapixels. Resize large photos or export them as JPEG.
+- Read the cause after **failed to upload**. If the browser could not read the image, select a local copy. If the connection failed, reconnect and check which photos were saved. For a Slack error such as `missing_scope` or `not_in_channel`, give an admin the error code and approximate time.
 - If **Photo unavailable. Select the photo again.** appears before saving, remove the old selection and use **Choose photos** to attach it again.
 - A new report needs a description. Resolving a ticket needs a written note. **Add note** accepts a photo alone. If you enter a note, use at least two non-space characters. Choose a role if **Respond as** appears.
 

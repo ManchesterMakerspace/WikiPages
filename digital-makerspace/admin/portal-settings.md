@@ -30,7 +30,7 @@ Deployment operators can give the portal a background tint by setting `BGCOLOR` 
   - **Members Relations Channel:** membership and volunteer approval alerts, and payment announcements. The default is `members_relations`.
   - **Logs Channel:** system logs and alerts about Slack users who are not linked to a member. If a checkout announcement fails with `channel_not_found`, look here for `[SlackChannelNotFound]`. The alert shows the channel name or ID the portal tried. For a failed `chat.update`, check the tool's announcement channel or its shop's Slack channel and confirm the bot has access.
   - **New Members Channel:** welcome messages for new Slack members.
-  - **Fix Tickets Channel** receives repair announcements, full notes and photos. Review the channel membership first. Even people who cannot open a private ticket can see its thread. Saving a blank value stops announcements, photo imports from replies and invitations for forwards. Photos submitted through forms remain available to ticket readers.
+  - **Fix Tickets Channel** receives repair announcements, full notes and photos. Review the channel membership first. Even people who cannot open a private ticket can see its thread and the description on **Open Tickets**. Saving a blank value stops canvas updates, announcements, photo imports from replies and invitations for forwards. Photos submitted through forms remain available to ticket readers.
   - **Volunteer Pending Channel:** notified when a volunteer task is waiting for review.
 - **Slack Channel Cache:** shows how many public channels are cached and when the cache last updated. **Clear and Rebuild Cache** refreshes it. Use it if a new channel is not being found.
 - **Slack User Sync:** **Enable Scheduled Sync** and **Enable Scheduled Profile Sync** are switches. **Run Now** matches the Slack workspace's users to members by email, which is useful after onboarding a batch of new members. **Resolve Slack Conflicts** opens the screen for members whose Slack account does not match. See [Slack Identity Conflicts](/digital-makerspace/admin/slack-identity-conflicts).
@@ -39,7 +39,9 @@ Deployment operators can give the portal a background tint by setting `BGCOLOR` 
 
 Invite the bot to **Fix Tickets Channel**. Before enabling it, have the Slack administrator check the app's file and channel history permissions and the `message.channels`, `message.groups` and `file_deleted` event subscriptions. Test a report and a direct photo reply with sample data.
 
-For [forwarded reports](/digital-makerspace/slack/fix-ticket-photos-and-forwards), the bot must recognize **Fix Tickets Channel** and **RM Channel** as two different Slack channels. Check both settings if invitations are missing. Two names for the same channel still count as one. This restriction applies only to invitations. Forward one message as a new channel post to test that only its author receives the private invitation.
+For [forwarded reports](/digital-makerspace/slack/fix-ticket-photos-and-forwards) and the **Open Tickets** canvas, the bot must recognize **Fix Tickets Channel** and **RM Channel** as two different Slack channels. Two names for one channel count as a shared destination. In a shared channel, one central post or thread reply covers both notifications. Photo replies still work.
+
+Review existing ticket descriptions and who can read the channel before choosing a separate destination. Saving either setting requests a refresh. If you switch channels or disable announcements, remove any obsolete canvas in Slack. Previously shared content stays in the old channel.
 
 ## Volunteer
 
@@ -55,6 +57,8 @@ Some labels here still say "credit". Read it as volunteer points.
 **Reservation Token** protects the public 24-hour shop and tool agenda. If you leave it blank, the agenda is public.
 
 ## Jobs
+
+To refresh **Open Tickets**, find **Reservation Canvas Rebuild** and choose **Run Now**. The job rebuilds the ticket list last, after the checkout canvases. Check the job status when it finishes.
 
 Heroku Scheduler cannot run monthly, so a few jobs run every day and only do their work on the day of the month set here: **Slack Channel Cache refresh day**, **Card Expiration Check day** and **Garbage Collector day** (1 to 31).
 

@@ -21,6 +21,12 @@ Choose **Filters** to narrow the log by **Category**, **Event**, **Changed By**,
 
 Choose **Show detail** on a row to see what changed.
 
+## Failed fix ticket photos
+
+Choose **Fix tickets** and look for **Ticket Photo Upload Failed**. It gives the upload step and available cause, plus the ticket number and photo position when known. A failure before the report is saved can have no ticket number. The entry omits the uploader's identity and file details.
+
+For `missing_scope`, check the Slack app's file permissions. For `not_in_channel`, check whether the bot has joined the configured channel. A browser report records the problem the member's device encountered.
+
 ## Membership expiration changes
 
 Manual renewals and date edits record the staff member, previous and new expiration, and selected renewal reason. For **Other**, open the event’s after snapshot to see the explanation. Analytics groups these changes under **Other** and Slack messages omit the explanation.
