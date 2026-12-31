@@ -20,9 +20,9 @@ Open **Fix Tickets** from the portal menu. The list shows every ticket you may r
 
 | Button | What it does |
 | --- | --- |
-| **Add Note** | Adds a note to the history. At least two characters. |
-| **Change Status** | Sets the status and the confirmation. |
-| **Edit Ticket** | Changes the title, description, category, shop, tool and visibility. |
+| **Add note** | Adds up to three photos, a written note or both to the history. Use at least two non-space characters if you enter text. |
+| **Change status** | Sets the status and the confirmation. You can include up to three photos with a status change. |
+| **Edit ticket** | Changes the title, description, category, shop, tool and visibility. |
 | **Assignees** | Assigns active members to the ticket. |
 | **Make this a bounty** | Publishes the ticket as a volunteer bounty. |
 | **Reveal Reporter** | Admins only. Shows who reported it. |
@@ -33,11 +33,20 @@ Choose a **Status**: **Open**, **In progress**, **Waiting for parts**, **Resolve
 
 ![Change Status](/images/fix-tickets/manager-status.png){width=450px}
 
+#### Document a completed repair
+
+1. If you are assigned to the ticket or have staff permission to change its status, choose **Change status** and select **Resolved**.
+2. Write a note describing the repair and any testing.
+3. To include photos, use **Choose photos** in the portal or **Photos (optional)** in the private Slack form. Attach up to three JPEG or PNG images, each at most 10 MiB and 25 megapixels.
+4. Choose **Confirm** in the portal or **Save** in Slack.
+
+**For later proof or a failed photo**, use **Add note** on the resolved ticket. A photo alone works and leaves the ticket resolved. If **Respond as** appears, **Assignee** shows your name and **Reporter** follows your original privacy choice.
+
 Closing a ticket (resolved, rejected or withdrawn) does not put a tool back in service. If you marked a tool out of service because of a ticket, use **Mark out of service** on the tool to change it. See [Add and Manage Tools and Shops](/digital-makerspace/resource-managers/tools-and-shops).
 
 ### Edit a ticket
 
-**Edit Ticket** also lets you make the ticket **Public (read-only)**. Doing that shows the full ticket and its existing notes to current members, so read it first. You can also tick **Announce to shop/tool Slack channel** and add a short announcement note, if the shop or tool has a channel.
+**Edit ticket** also lets you make the ticket **Public (read-only)**. Review notes, photos, captions and Slack file links first. All become visible to current members, though Slack still controls who can open linked files. You can also tick **Announce to shop/tool Slack channel** and add a short announcement note, if the shop or tool has a channel.
 
 ### Assign people
 
@@ -51,7 +60,7 @@ Use this when a ticket is a job a volunteer could do.
 2. Edit the **Bounty title**, write a **Public bounty description**, and set the **Volunteer points**. Points go from 0.5 to 2 in steps of 0.5.
 3. Choose **Confirm**.
 
-Saving publishes the ticket and all its notes to current members, so review the text first. The ticket stays public while its bounty is active. A member claims and completes the bounty like any other volunteer task, and the reporter cannot claim their own. Withdrawing the ticket cancels an unclaimed bounty.
+Saving publishes the ticket and its history to current members, so review the text, photos and links first. The ticket stays public while its bounty is active. A member claims and completes the bounty like any other volunteer task, and the reporter cannot claim their own. Withdrawing the ticket cancels an unclaimed bounty.
 
 ![Make this a bounty](/images/fix-tickets/manager-bounty.png){width=450px}
 
@@ -59,10 +68,18 @@ Saving publishes the ticket and all its notes to current members, so review the 
 
 Reporters are anonymous unless they chose **Show my identity**. Admins can use **Reveal Reporter**, which asks you to confirm that you have a legitimate administrative need. The access is recorded in the audit log. Do not reveal a reporter unless you must, and do not repeat what you learn.
 
+Anyone with an active, unexpired membership linked to Slack can contribute a photo in the ticket thread. History and notifications credit that person by name without identifying their role. Contributing grants no access to read or manage the ticket. See [Fix Ticket Photos and Forwards in Slack](/digital-makerspace/slack/fix-ticket-photos-and-forwards).
+
+## Open Tickets in Slack
+
+If your makerspace uses a separate **Fix Tickets Channel**, open its **Open Tickets** tab to review active reports across all shops. Select a title to open the ticket in the portal. Change the ticket there or in Slack. The bot updates the list automatically and replaces manual canvas edits during a full rebuild.
+
+The list leaves out submitter details, but everyone in the channel can read descriptions of private tickets. Keep identifying details out of titles and descriptions. When the ticket and RM channels are the same, look for one central post or thread reply.
+
 ## Settings (admins)
 
 - **Open ticket limit per reporter** and the **maximum bounty points** (default 2) are set in **Portal Settings**.
-- Ticket updates are sent to members and assignees as Slack messages. An optional central Slack channel for ticket announcements is set on the **Slack** tab of **Portal Settings**. Full notes are visible to everyone in that channel, so test the channel before you turn it on.
+- Members and assignees receive updates by Slack message. Check the **Fix Tickets Channel** setting in [Portal Settings](/digital-makerspace/admin/portal-settings#slack). Everyone in that channel can see full notes and photos, including those on private tickets.
 
 ## Troubleshooting
 

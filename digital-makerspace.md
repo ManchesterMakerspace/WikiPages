@@ -32,6 +32,7 @@ How-to articles for the member portal at members.manchestermakerspace.org, organ
 - [The /checkout Slack Command](/digital-makerspace/slack/checkout-command)
 - [Reservation Checkout Expiration in Slack](/digital-makerspace/slack/reservation-checkout-expiration)
 - [Fix Ticket Notifications in Slack](/digital-makerspace/slack/fix-ticket-notifications)
+- [Fix Ticket Photos and Forwards in Slack](/digital-makerspace/slack/fix-ticket-photos-and-forwards)
 - [Volunteering at the Makerspace](/volunteer-credit)
 - [Troubleshooting](/digital-makerspace/troubleshooting) and [Troubleshooting: Tool Checkouts](/digital-makerspace/troubleshooting/checkouts)
 

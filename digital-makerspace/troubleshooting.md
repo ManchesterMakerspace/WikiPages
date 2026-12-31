@@ -224,6 +224,49 @@ Check your spam folder first. Billing and rental messages are always sent. If yo
 
 If an email to you could not be delivered, for example because the address has a typo or the mailbox no longer exists, and your Slack account is linked, you get a Slack message saying so. The board is told as well. Update the email address on your profile, or ask a board member to correct it.
 
+## Fix tickets
+
+### The Open Tickets tab is missing or out of date
+
+Check **Fix Tickets Channel** and **RM Channel** with an admin. The bot maintains the tab only when the two settings point to different Slack channels. A shared channel gets one announcement. A blank ticket channel turns off updates.
+
+If the channels differ, ask an admin to confirm the bot can find both channels and read and edit canvases in the ticket channel. Under **Jobs**, choose **Run Now** for **Reservation Canvas Rebuild** and check its status. Resolved, rejected and withdrawn tickets are intentionally absent. Seeing a title on the canvas does not grant access to a private ticket.
+
+### Slack will not open a ticket form or list
+
+Read the private reply from `/fix-tickets` or `/fix`. The shop channel only selects a shop for you.
+
+- If Slack did not identify your workspace or account, run the command again in the makerspace workspace. If the portal cannot verify the workspace, contact an admin.
+- If your Slack account has no linked member, ask an admin to check the link. Contact an admin about an inactive, suspended or revoked membership.
+- If `/fix-tickets mine` opens but `/fix-tickets new` fails, check your membership status and expiration date in the portal. Renew an expired membership or ask an admin about a missing date. If you reached the ticket limit, close or withdraw a report that no longer needs work.
+
+### A photo failed or the form will not submit
+
+- **Skipped selection** means you should check the numbered files. Use up to three still JPEG or PNG images, each at most 10 MiB and 25 megapixels. Resize large photos or export them as JPEG.
+- Read the cause after **failed to upload**. If the browser could not read the image, select a local copy. If the connection failed, reconnect and check which photos were saved. For a Slack error such as `missing_scope` or `not_in_channel`, give an admin the error code and approximate time.
+- If **Photo unavailable. Select the photo again.** appears before saving, remove the old selection and use **Choose photos** to attach it again.
+- A new report needs a description. Resolving a ticket needs a written note. **Add note** accepts a photo alone. If you enter a note, use at least two non-space characters. Choose a role if **Respond as** appears.
+
+If an upload fails after you submit, the ticket keeps valid text, status changes and successful pictures. Check the portal message or private Slack message and send only the failed pictures with **Add note**, even if the ticket is resolved. If every picture in a photo-only note fails, the history stays unchanged. Choose the photos again and retry.
+
+### I cannot find a resolved ticket or its photo
+
+Include **Resolved** in **Statuses (clear for all)** or open the ticket by number in Slack. Sign in with the account that can read the ticket.
+
+- If a photo is processing, give it time. If **Retry** appears, choose it to load the picture again.
+- If Slack deletes the stored photo or it expires, the image becomes unavailable. The repair history remains. Someone with note access can add another copy.
+- **These files require Slack access** means you need permission to open the original file in Slack.
+
+### My Slack reply did not appear on the ticket
+
+Attach your own photo to a new reply in the bot's ticket thread in the central tickets channel. Check that your membership is active and unexpired and that your Slack account is linked. Text alone stays in Slack. Send up to three photos per reply. If the bot identifies extra or failed photos, send just those in another reply. Contributing a photo does not let you open a private ticket.
+
+### I did not get an invitation or my draft is incomplete
+
+Only the original author can get a private invitation. The forward must be a new post in **Fix Tickets Channel**, outside a thread. The bot needs to identify the author, and the channel must be separate from **RM Channel**. Check your linked account and open-ticket limit. If the attachment selection is unavailable, reopen the invitation. If you are eligible to report and the invitation is missing, expired or dismissed, use `/fix new` to report directly.
+
+If the preview is incomplete, supply the missing text and photos yourself. Select at most three photos across the original message and new uploads. If **Link privacy** stops you from submitting, clear the selected Slack links or acknowledge that opening them can reveal who uploaded the files. See [Fix Ticket Photos and Forwards in Slack](/digital-makerspace/slack/fix-ticket-photos-and-forwards).
+
 ## Tools
 
 ### I cannot request a checkout, or my request has not been approved
